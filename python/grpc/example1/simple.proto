@@ -1,0 +1,14 @@
+syntax = "proto3";
+service QueryService {
+rpc GetName (QueryRequest) returns (NameResponse);
+rpc GetScore (QueryRequest) returns (ScoreResponse);
+}
+message QueryRequest {
+string id = 1;
+}
+message NameResponse {
+string name = 1;
+}
+message ScoreResponse {
+int32 score = 1;
+}

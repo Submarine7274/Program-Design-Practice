@@ -1,0 +1,20 @@
+syntax = "proto3";
+service GradeService {
+// 詢問 1：查詢特定科目的分數
+rpc GetSubjectScore (SubjectRequest) returns (ScoreResponse);
+// 詢問 2：查詢學生的所有科目平均分數
+rpc GetAverageScore (StudentRequest) returns (AverageResponse);
+}
+message SubjectRequest {
+string student_id = 1;
+string subject = 2;
+}
+message ScoreResponse {
+int32 score = 1;
+}
+message StudentRequest {
+string student_id = 1;
+}
+message AverageResponse {
+double average = 1;
+}
