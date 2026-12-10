@@ -276,3 +276,63 @@ walk(names(all_plots), ~ {
   }
 })
 export_steam_charts(plot_list = all_plots)
+# 1. 篩選出 RTX 40 與 50 系列獨立顯卡資料
+# 原因：避開歷史神卡的市佔率排擠效應，專門觀察近代兩代顯卡的交替走勢
+df_rtx_40_50 <- df_cleaned %>%
+  filter(
+    category == "Video Card Description",
+    # 鎖定 RTX 40 或 50 開頭的型號，且排除筆電版 (Laptop) 以維持桌面市場純粹性
+    str_detect(name, "NVIDIA GeForce RTX (40|50)[0-9]{2}"),
+    !str_detect(name, "Laptop"),
+    # 限制時間軸從 2022 年底（40系剛發售前夕）開始，讓圖表比例更聚焦
+    date >= as.Date("2022-10-01")
+  )
+
+# 2. 繪製 RTX 40 / 50 系列專屬趨勢圖
+p_rtx_modern <- ggplot(df_rtx_40_50, aes(x = date, y = percentage_clean, color = name, group = name)) +
+  # 畫出折線與數據節點
+  geom_line(linewidth = 1.2, alpha = 0.9) +
+  geom_point(size = 1.5, alpha = 0.7) +
+  
+  # 標示 2026-09-01 異常清洗點（讓評審知道這裡原本有網咖突波但已被內插修正）
+  geom_vline(xintercept = as.Date("2026-09-01"), linetype = "dashed", color = "#d73027", linewidth = 0.8) +
+  annotate(
+    "text", x = as.Date("2026-09-01"), y = max(df_rtx_40_50$percentage_clean, na.rm = TRUE) * 0.95,
+    label = "2026-09 抽樣突波\n(已執行線性內插清洗)", color = "#d73027", 
+    hjust = 1.05, size = 3.5, fontface = "bold", family = ui_config$font_family
+  ) +
+  
+  # 格式化 X 軸（每半年一個刻度）與 Y 軸（百分比）
+  scale_x_date(date_breaks = "6 months", date_labels = "%Y-%m") +
+  scale_y_continuous(labels = percent_format(accuracy = 0.1)) +
+  
+  # 套用你既有的全域 UI 主題設定
+  theme_minimal(base_size = ui_config$base_size, base_family = ui_config$font_family) +
+  theme(
+    plot.title = element_text(face = "bold", size = ui_config$title_size),
+    plot.subtitle = element_text(size = ui_config$subtitle_size, color = ui_config$color_normal),
+    axis.title = element_text(face = "bold", size = ui_config$axis_title_size),
+    axis.text = element_text(size = ui_config$axis_text_size, color = ui_config$color_text),
+    legend.title = element_text(face = "bold", size = ui_config$legend_title_size),
+    legend.text = element_text(size = ui_config$legend_text_size),
+    panel.grid.minor = element_blank()
+  ) +
+  labs(
+    title = "近代顯卡世代交替：NVIDIA RTX 40 與 50 系列市佔趨勢",
+    subtitle = "排除筆電版本與歷史長尾效應，聚焦 2022 年底至今之桌面級主流顯卡消長",
+    x = "統計年份與月份",
+    y = "市佔率",
+    color = "顯示卡型號"
+  )
+
+# 顯示圖表
+print(p_rtx_modern)
+
+# 3. 匯出至資料夾
+ggsave(
+  filename = file.path("steam_charts_output", "rtx_40_50_trend.png"),
+  plot = p_rtx_modern,
+  width = 16,
+  height = 9,
+  dpi = 120
+)
