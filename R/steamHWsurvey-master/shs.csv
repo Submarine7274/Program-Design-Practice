@@ -64958,7 +64958,7 @@ date,category,name,change,percentage
 2026/2/1,Free Hard Drive Space,10 GB to  99 GB,0.013603185,0.15275
 2026/2/1,Free Hard Drive Space,100 GB to 249 GB,0.008632138,0.22785
 2026/2/1,Free Hard Drive Space,2 TB to 3 TB,-0.017786561,0.02485
-2026/2/1,Free Hard Drive Space,250 GB to 499 GB,0.006901158,0.22615
+2026/2/1,Free Hard Drive Space,250 GB to 499 GB,0.006901158,0.2261499999999999
 2026/2/1,Free Hard Drive Space,3 TB to 4 TB,-0.046875,0.0183
 2026/2/1,Free Hard Drive Space,500 GB to 749 GB,0.001776199,0.1128
 2026/2/1,Free Hard Drive Space,750 GB to 999 GB,-0.007034632,0.09175
@@ -64969,10 +64969,10 @@ date,category,name,change,percentage
 2026/2/1,Intel CPU Speeds,1.5 Ghz to 1.69 Ghz,0.026315789,0.00195
 2026/2/1,Intel CPU Speeds,1.7 Ghz to 1.99 Ghz,0.028846154,0.0107
 2026/2/1,Intel CPU Speeds,2.0 Ghz to 2.29 Ghz,-0.026645768,0.03105
-2026/2/1,Intel CPU Speeds,2.3 Ghz to 2.69 Ghz,-0.012206798,0.20635
+2026/2/1,Intel CPU Speeds,2.3 Ghz to 2.69 Ghz,-0.012206798,0.2063499999999999
 2026/2/1,Intel CPU Speeds,2.7 Ghz to 2.99 Ghz,-0.005760369,0.0863
 2026/2/1,Intel CPU Speeds,3.0 Ghz to 3.29 Ghz,0.003018109,0.04985
-2026/2/1,Intel CPU Speeds,3.3 Ghz to 3.69 Ghz,-0.021894904,0.12285
+2026/2/1,Intel CPU Speeds,3.3 Ghz to 3.69 Ghz,-0.021894904,0.1228499999999999
 2026/2/1,Intel CPU Speeds,3.7 Ghz and above,0.011583012,0.0262
 2026/2/1,Intel CPU Speeds,Below 1.4 Ghz,0.047297297,0.00775
 2026/2/1,Intel CPU Speeds,Unspecified,0,0.0001
@@ -64998,7 +64998,7 @@ date,category,name,change,percentage
 2026/2/1,Language,Romanian,-0.035714286,0.00135
 2026/2/1,Language,Russian,-0.044960474,0.09665
 2026/2/1,Language,Simplified Chinese,-0.023260687,0.23305
-2026/2/1,Language,Spanish - Latin America,0.102941176,0.0075
+2026/2/1,Language,Spanish - Latin America,0.1029411764705808,0.0075
 2026/2/1,Language,Spanish - Spain,0.069905213,0.04515
 2026/2/1,Language,Swedish,0.057692308,0.00275
 2026/2/1,Language,Thai,-0.065934066,0.0085
@@ -65018,7 +65018,7 @@ date,category,name,change,percentage
 2026/2/1,Multi-Monitor Desktop Resolution,3520 x 1080,-0.014084507,0.014
 2026/2/1,Multi-Monitor Desktop Resolution,3600 x 1080,-0.031914894,0.0091
 2026/2/1,Multi-Monitor Desktop Resolution,3640 x 1920,-0.00456621,0.0436
-2026/2/1,Multi-Monitor Desktop Resolution,3840 x 1080,-0.010570403,0.4961
+2026/2/1,Multi-Monitor Desktop Resolution,3840 x 1080,-0.010570403,0.4960999999999999
 2026/2/1,Multi-Monitor Desktop Resolution,3840 x 1081,-0.009259259,0.0107
 2026/2/1,Multi-Monitor Desktop Resolution,3840 x 1082,0,0.0062
 2026/2/1,Multi-Monitor Desktop Resolution,3840 x 1083,0.010869565,0.0093
@@ -65036,7 +65036,7 @@ date,category,name,change,percentage
 2026/2/1,Multi-Monitor Desktop Resolution,4880 x 2560,0,0.005
 2026/2/1,Multi-Monitor Desktop Resolution,4920 x 1920,0,0.008
 2026/2/1,Multi-Monitor Desktop Resolution,4920 x 2160,-0.033333333,0.0058
-2026/2/1,Multi-Monitor Desktop Resolution,5120 x 1440,0.002918288,0.1031
+2026/2/1,Multi-Monitor Desktop Resolution,5120 x 1440,0.002918288,0.1030999999999999
 2026/2/1,Multi-Monitor Desktop Resolution,5120 x 1600,0,0.0084
 2026/2/1,Multi-Monitor Desktop Resolution,5120 x 2880,0.086206897,0.0063
 2026/2/1,Multi-Monitor Desktop Resolution,5280 x 2560,-0.038461538,0.005
@@ -65071,7 +65071,7 @@ date,category,name,change,percentage
 2026/2/1,Other Settings,AVX512ER,,0
 2026/2/1,Other Settings,AVX512F,0.00577634,0.21765
 2026/2/1,Other Settings,AVX512PF,,0
-2026/2/1,Other Settings,AVX512VNNI,0.00553761,0.2179
+2026/2/1,Other Settings,AVX512VNNI,0.00553761,0.2178999999999999
 2026/2/1,Other Settings,BMI1,-0.001416133,0.95195
 2026/2/1,Other Settings,BMI2,-0.001421053,0.94865
 2026/2/1,Other Settings,CMPXCHG16B,-0.002030663,0.9829
@@ -65082,21 +65082,21 @@ date,category,name,change,percentage
 2026/2/1,Other Settings,LAHF / SAHF,-0.00208143,0.98285
 2026/2/1,Other Settings,NTFS,-0.004231909,0.9412
 2026/2/1,Other Settings,PrefetchW,,0
-2026/2/1,Other Settings,SHA,-0.000774994,0.7736
+2026/2/1,Other Settings,SHA,-0.000774994,0.7736000000000001
 2026/2/1,Other Settings,SSE2,-0.002030663,0.9829
 2026/2/1,Other Settings,SSE3,-0.002030663,0.9829
 2026/2/1,Other Settings,SSE4.1,-0.002083757,0.98175
 2026/2/1,Other Settings,SSE4.2,-0.002033967,0.9813
 2026/2/1,Other Settings,SSE4a,0.00845103,0.43555
 2026/2/1,Other Settings,SSSE3,-0.002032314,0.9821
-2026/2/1,Physical CPUs,1 cpu,0.25,0.00025
+2026/2/1,Physical CPUs,1 cpu,0.2499999999999999,0.00025
 2026/2/1,Physical CPUs,10 cpus,-0.018348624,0.0749
 2026/2/1,Physical CPUs,11 cpus,0,0.0004
 2026/2/1,Physical CPUs,12 cpus,0.004761905,0.05275
 2026/2/1,Physical CPUs,128 cpus,,0
 2026/2/1,Physical CPUs,13 cpus,,0
 2026/2/1,Physical CPUs,14 cpus,-0.009164969,0.04865
-2026/2/1,Physical CPUs,15 cpus,inf,5.00E-05
+2026/2/1,Physical CPUs,15 cpus,inf,5e-05
 2026/2/1,Physical CPUs,16 cpus,0.015653775,0.05515
 2026/2/1,Physical CPUs,17 cpus,,0
 2026/2/1,Physical CPUs,18 cpus,0.1,0.00055
@@ -65120,12 +65120,12 @@ date,category,name,change,percentage
 2026/2/1,Physical CPUs,40 cpus,,0
 2026/2/1,Physical CPUs,44 cpus,,0
 2026/2/1,Physical CPUs,48 cpus,,0
-2026/2/1,Physical CPUs,5 cpus,0.107142857,0.00155
+2026/2/1,Physical CPUs,5 cpus,0.1071428571428571,0.00155
 2026/2/1,Physical CPUs,52 cpus,,0
 2026/2/1,Physical CPUs,56 cpus,,0
 2026/2/1,Physical CPUs,6 cpus,-0.011950791,0.2811
 2026/2/1,Physical CPUs,64 cpus,,0
-2026/2/1,Physical CPUs,7 cpus,-0.5,5.00E-05
+2026/2/1,Physical CPUs,7 cpus,-0.5,5e-05
 2026/2/1,Physical CPUs,72 cpus,,0
 2026/2/1,Physical CPUs,8 cpus,0.009186352,0.26915
 2026/2/1,Physical CPUs,9 cpus,,0
@@ -65134,7 +65134,7 @@ date,category,name,change,percentage
 2026/2/1,Primary Display Resolution,1360 x 768,0.022727273,0.0045
 2026/2/1,Primary Display Resolution,1366 x 768,0.025316456,0.0243
 2026/2/1,Primary Display Resolution,1440 x 900,0.025316456,0.0081
-2026/2/1,Primary Display Resolution,1470 x 956,0.115384615,0.00435
+2026/2/1,Primary Display Resolution,1470 x 956,0.1153846153846153,0.00435
 2026/2/1,Primary Display Resolution,1600 x 900,0.007142857,0.00705
 2026/2/1,Primary Display Resolution,1680 x 1050,0.011363636,0.00445
 2026/2/1,Primary Display Resolution,1920 x 1080,-0.006274957,0.5226
@@ -65168,10 +65168,10 @@ date,category,name,change,percentage
 2026/2/1,Total Hard Drive Space,Above 1 TB,-0.021211542,0.5122
 2026/2/1,Total Hard Drive Space,Less than 10 GB,,0
 2026/2/1,Total Hard Drive Space,Unspecified,-0.3,0.00035
-2026/2/1,VR Headsets,Bigscreen Beyond,0.207865169,0.01075
+2026/2/1,VR Headsets,Bigscreen Beyond,0.2078651685393257,0.01075
 2026/2/1,VR Headsets,HTC VIVE XR Elite,-0.06,0.00235
 2026/2/1,VR Headsets,HTC Vive,0.03187251,0.0259
-2026/2/1,VR Headsets,HTC Vive Cosmos,0.153846154,0.0015
+2026/2/1,VR Headsets,HTC Vive Cosmos,0.1538461538461539,0.0015
 2026/2/1,VR Headsets,HTC Vive Focus Vision,0.090909091,0.0024
 2026/2/1,VR Headsets,HTC Vive Pro,-0.028169014,0.0069
 2026/2/1,VR Headsets,HTC Vive Pro 2,0.03125,0.0066
@@ -65180,15 +65180,15 @@ date,category,name,change,percentage
 2026/2/1,VR Headsets,Meta Quest 3S,0.018714402,0.1252
 2026/2/1,VR Headsets,Meta Quest Pro,0.092741935,0.01355
 2026/2/1,VR Headsets,Oculus Quest,-0.026785714,0.00545
-2026/2/1,VR Headsets,Oculus Quest 2,-0.021665966,0.23255
+2026/2/1,VR Headsets,Oculus Quest 2,-0.021665966,0.2325499999999999
 2026/2/1,VR Headsets,Oculus Rift,0.002512563,0.01995
-2026/2/1,VR Headsets,Oculus Rift DK2,0.5,0.00015
+2026/2/1,VR Headsets,Oculus Rift DK2,0.5000000000000001,0.00015
 2026/2/1,VR Headsets,Oculus Rift S,-0.019230769,0.0408
 2026/2/1,VR Headsets,Other,0.018518519,0.00825
 2026/2/1,VR Headsets,Pico 4,-0.087871287,0.03685
 2026/2/1,VR Headsets,Pico Neo 3,-0.136363636,0.00475
 2026/2/1,VR Headsets,Pimax HMD,-0.06779661,0.0055
-2026/2/1,VR Headsets,Riftcat Vridge,0.142857143,0.0016
+2026/2/1,VR Headsets,Riftcat Vridge,0.1428571428571427,0.0016
 2026/2/1,VR Headsets,Sony PS VR2,-0.018099548,0.0217
 2026/2/1,VR Headsets,Sony PlayStation VR,0,0.0004
 2026/2/1,VR Headsets,Steam users with VR Headsets,-0.050847458,0.0168
@@ -65199,14 +65199,14 @@ date,category,name,change,percentage
 2026/2/1,VRAM,1 GB,-0.132947977,0.03
 2026/2/1,VRAM,10 GB,-0.047393365,0.0201
 2026/2/1,VRAM,11 GB,-0.1125,0.01065
-2026/2/1,VRAM,12 GB,-0.045454545,0.14385
-2026/2/1,VRAM,16 GB,0.239862543,0.1804
+2026/2/1,VRAM,12 GB,-0.045454545,0.1438499999999999
+2026/2/1,VRAM,16 GB,0.2398625429553265,0.1804
 2026/2/1,VRAM,2 GB,-0.045623836,0.05125
-2026/2/1,VRAM,20 GB,0.4296875,0.00915
+2026/2/1,VRAM,20 GB,0.4296874999999921,0.00915
 2026/2/1,VRAM,22 GB,0.007,0.007
-2026/2/1,VRAM,24 GB,0.128571429,0.04345
+2026/2/1,VRAM,24 GB,0.1285714285714286,0.04345
 2026/2/1,VRAM,3 GB,0.007462687,0.0135
-2026/2/1,VRAM,32 GB,0.17816092,0.01025
+2026/2/1,VRAM,32 GB,0.1781609195402298,0.01025
 2026/2/1,VRAM,4 GB,-0.031296572,0.065
 2026/2/1,VRAM,512 MB,-0.165105386,0.03565
 2026/2/1,VRAM,6 GB,-0.13336933,0.08025
@@ -65298,7 +65298,7 @@ date,category,name,change,percentage
 2026/3/1,Free Hard Drive Space,10 GB to  99 GB,0.013420622,0.1548
 2026/3/1,Free Hard Drive Space,100 GB to 249 GB,0.008558262,0.2298
 2026/3/1,Free Hard Drive Space,2 TB to 3 TB,-0.018108652,0.0244
-2026/3/1,Free Hard Drive Space,250 GB to 499 GB,0.006853858,0.2277
+2026/3/1,Free Hard Drive Space,250 GB to 499 GB,0.006853858,0.2276999999999999
 2026/3/1,Free Hard Drive Space,3 TB to 4 TB,-0.049180328,0.0174
 2026/3/1,Free Hard Drive Space,500 GB to 749 GB,0.00177305,0.113
 2026/3/1,Free Hard Drive Space,750 GB to 999 GB,-0.007084469,0.0911
@@ -65309,7 +65309,7 @@ date,category,name,change,percentage
 2026/3/1,Intel CPU Speeds,1.5 Ghz to 1.69 Ghz,0.025641026,0.002
 2026/3/1,Intel CPU Speeds,1.7 Ghz to 1.99 Ghz,0.028037383,0.011
 2026/3/1,Intel CPU Speeds,2.0 Ghz to 2.29 Ghz,-0.027375201,0.0302
-2026/3/1,Intel CPU Speeds,2.3 Ghz to 2.69 Ghz,-0.012357645,0.2038
+2026/3/1,Intel CPU Speeds,2.3 Ghz to 2.69 Ghz,-0.012357645,0.2037999999999999
 2026/3/1,Intel CPU Speeds,2.7 Ghz to 2.99 Ghz,-0.005793743,0.0858
 2026/3/1,Intel CPU Speeds,3.0 Ghz to 3.29 Ghz,0.003009027,0.05
 2026/3/1,Intel CPU Speeds,3.3 Ghz to 3.69 Ghz,-0.022385022,0.1201
@@ -65358,7 +65358,7 @@ date,category,name,change,percentage
 2026/3/1,Multi-Monitor Desktop Resolution,3520 x 1080,-0.014285714,0.0138
 2026/3/1,Multi-Monitor Desktop Resolution,3600 x 1080,-0.032967033,0.0088
 2026/3/1,Multi-Monitor Desktop Resolution,3640 x 1920,-0.004587156,0.0434
-2026/3/1,Multi-Monitor Desktop Resolution,3840 x 1080,-0.01068333,0.4908
+2026/3/1,Multi-Monitor Desktop Resolution,3840 x 1080,-0.01068333,0.4907999999999999
 2026/3/1,Multi-Monitor Desktop Resolution,3840 x 1081,-0.009345794,0.0106
 2026/3/1,Multi-Monitor Desktop Resolution,3840 x 1082,0,0.0062
 2026/3/1,Multi-Monitor Desktop Resolution,3840 x 1083,0.010752688,0.0094
@@ -65376,7 +65376,7 @@ date,category,name,change,percentage
 2026/3/1,Multi-Monitor Desktop Resolution,4880 x 2560,0,0.005
 2026/3/1,Multi-Monitor Desktop Resolution,4920 x 1920,0,0.008
 2026/3/1,Multi-Monitor Desktop Resolution,4920 x 2160,-0.034482759,0.0056
-2026/3/1,Multi-Monitor Desktop Resolution,5120 x 1440,0.002909796,0.1034
+2026/3/1,Multi-Monitor Desktop Resolution,5120 x 1440,0.002909796,0.1033999999999999
 2026/3/1,Multi-Monitor Desktop Resolution,5120 x 1600,0,0.0084
 2026/3/1,Multi-Monitor Desktop Resolution,5120 x 2880,0.079365079,0.0068
 2026/3/1,Multi-Monitor Desktop Resolution,5280 x 2560,-0.04,0.0048
@@ -65394,7 +65394,7 @@ date,category,name,change,percentage
 2026/3/1,Multi-Monitor Desktop Resolution,Other,0.011231603,0.5222
 2026/3/1,OS Version,Arch Linux 64 bit,0.0015,0.0034
 2026/3/1,OS Version,Linux Mint 22.2 64 bit,-0.517241379,0.0007
-2026/3/1,OS Version,Linux Mint 22.3 64 bit,0.542857143,0.0027
+2026/3/1,OS Version,Linux Mint 22.3 64 bit,0.5428571428571429,0.0027
 2026/3/1,OS Version,MacOS 12.7.6 64 bit,0.0005,0.0005
 2026/3/1,OS Version,MacOS 15.5.0 64 bit,0.0006,0.0006
 2026/3/1,OS Version,MacOS 15.6.1 64 bit,-0.393939394,0.001
@@ -65436,7 +65436,7 @@ date,category,name,change,percentage
 2026/3/1,Other Settings,SSE4.2,-0.002038113,0.9793
 2026/3/1,Other Settings,SSE4a,0.008380209,0.4392
 2026/3/1,Other Settings,SSSE3,-0.002036452,0.9801
-2026/3/1,Physical CPUs,1 cpu,0.2,0.0003
+2026/3/1,Physical CPUs,1 cpu,0.1999999999999998,0.0003
 2026/3/1,Physical CPUs,10 cpus,-0.018691589,0.0735
 2026/3/1,Physical CPUs,11 cpus,0,0.0004
 2026/3/1,Physical CPUs,112 cpus,0,0
@@ -65481,7 +65481,7 @@ date,category,name,change,percentage
 2026/3/1,Primary Display Resolution,1360 x 768,0.022222222,0.0046
 2026/3/1,Primary Display Resolution,1366 x 768,0.024691358,0.0249
 2026/3/1,Primary Display Resolution,1440 x 900,0.024691358,0.0083
-2026/3/1,Primary Display Resolution,1470 x 956,0.103448276,0.0048
+2026/3/1,Primary Display Resolution,1470 x 956,0.1034482758620689,0.0048
 2026/3/1,Primary Display Resolution,1512 x 982,0.0034,0.0034
 2026/3/1,Primary Display Resolution,1600 x 900,0.007092199,0.0071
 2026/3/1,Primary Display Resolution,1680 x 1050,0.011235955,0.0045
@@ -65500,7 +65500,7 @@ date,category,name,change,percentage
 2026/3/1,System RAM,16 GB,0.008989041,0.4097
 2026/3/1,System RAM,24 GB,0.039370079,0.0198
 2026/3/1,System RAM,28 GB,0.0055,0.0055
-2026/3/1,System RAM,32 GB,-0.018756699,0.3662
+2026/3/1,System RAM,32 GB,-0.018756699,0.3661999999999999
 2026/3/1,System RAM,4 GB,0.019354839,0.0158
 2026/3/1,System RAM,48 GB,-0.021459227,0.0114
 2026/3/1,System RAM,60 GB,0.005405405,0.0093
@@ -65520,7 +65520,7 @@ date,category,name,change,percentage
 2026/3/1,VR Headsets,Bigscreen Beyond,0.172093023,0.0126
 2026/3/1,VR Headsets,HTC VIVE XR Elite,-0.063829787,0.0022
 2026/3/1,VR Headsets,HTC Vive,0.030888031,0.0267
-2026/3/1,VR Headsets,HTC Vive Cosmos,0.133333333,0.0017
+2026/3/1,VR Headsets,HTC Vive Cosmos,0.1333333333333332,0.0017
 2026/3/1,VR Headsets,HTC Vive Focus Vision,0.083333333,0.0026
 2026/3/1,VR Headsets,HTC Vive Pro,-0.028985507,0.0067
 2026/3/1,VR Headsets,HTC Vive Pro 2,0.03030303,0.0068
@@ -65530,7 +65530,7 @@ date,category,name,change,percentage
 2026/3/1,VR Headsets,Oculus Quest,-0.027522936,0.0053
 2026/3/1,VR Headsets,Oculus Quest 2,-0.022145775,0.2274
 2026/3/1,VR Headsets,Oculus Rift,0.002506266,0.02
-2026/3/1,VR Headsets,Oculus Rift DK2,0.333333333,0.0002
+2026/3/1,VR Headsets,Oculus Rift DK2,0.3333333333333332,0.0002
 2026/3/1,VR Headsets,Oculus Rift S,-0.019607843,0.04
 2026/3/1,VR Headsets,Other,0.018181818,0.0084
 2026/3/1,VR Headsets,Pico 4,-0.096336499,0.0333
@@ -65548,12 +65548,12 @@ date,category,name,change,percentage
 2026/3/1,VRAM,1 GB,-0.153333333,0.0254
 2026/3/1,VRAM,10 GB,-0.049751244,0.0191
 2026/3/1,VRAM,11 GB,-0.126760563,0.0093
-2026/3/1,VRAM,12 GB,-0.047619048,0.137
-2026/3/1,VRAM,16 GB,0.19345898,0.2153
+2026/3/1,VRAM,12 GB,-0.047619048,0.1369999999999999
+2026/3/1,VRAM,16 GB,0.1934589800443458,0.2153
 2026/3/1,VRAM,2 GB,-0.047804878,0.0488
-2026/3/1,VRAM,20 GB,0.300546448,0.0119
+2026/3/1,VRAM,20 GB,0.3005464480874279,0.0119
 2026/3/1,VRAM,22 GB,0,0.007
-2026/3/1,VRAM,24 GB,0.113924051,0.0484
+2026/3/1,VRAM,24 GB,0.1139240506329112,0.0484
 2026/3/1,VRAM,3 GB,0.007407407,0.0136
 2026/3/1,VRAM,32 GB,0.151219512,0.0118
 2026/3/1,VRAM,4 GB,-0.032307692,0.0629
@@ -65654,7 +65654,7 @@ date,category,name,change,percentage
 2026/3/1,Video Card Description,NVIDIA GeForce RTX 4090,-0.013333333,0.0074
 2026/3/1,Video Card Description,NVIDIA GeForce RTX 5050 Laptop GPU,0.0022,0.0022
 2026/3/1,Video Card Description,NVIDIA GeForce RTX 5060,-0.019354839,0.0228
-2026/3/1,Video Card Description,NVIDIA GeForce RTX 5060 Laptop GPU,0.333333333,0.017
+2026/3/1,Video Card Description,NVIDIA GeForce RTX 5060 Laptop GPU,0.3333333333333333,0.017
 2026/3/1,Video Card Description,NVIDIA GeForce RTX 5060 Ti,0.025974026,0.0158
 2026/3/1,Video Card Description,NVIDIA GeForce RTX 5070,-0.003690037,0.027
 2026/3/1,Video Card Description,NVIDIA GeForce RTX 5070 Laptop GPU,0.0042,0.0042
@@ -65668,7 +65668,7 @@ date,category,name,change,percentage
 2026/4/1,Free Hard Drive Space,10 GB to  99 GB,0.0025,0.1573
 2026/4/1,Free Hard Drive Space,100 GB to 249 GB,0.0049,0.2347
 2026/4/1,Free Hard Drive Space,2 TB to 3 TB,-0.0007,0.0237
-2026/4/1,Free Hard Drive Space,250 GB to 499 GB,0,0.2277
+2026/4/1,Free Hard Drive Space,250 GB to 499 GB,0,0.2276999999999999
 2026/4/1,Free Hard Drive Space,3 TB to 4 TB,-0.0005,0.0169
 2026/4/1,Free Hard Drive Space,500 GB to 749 GB,-0.0005,0.1125
 2026/4/1,Free Hard Drive Space,750 GB to 999 GB,-0.002,0.0891
@@ -65682,7 +65682,7 @@ date,category,name,change,percentage
 2026/4/1,Intel CPU Speeds,2.3 Ghz to 2.69 Ghz,0.0035,0.2073
 2026/4/1,Intel CPU Speeds,2.7 Ghz to 2.99 Ghz,-0.001,0.0848
 2026/4/1,Intel CPU Speeds,3.0 Ghz to 3.29 Ghz,-0.0006,0.0494
-2026/4/1,Intel CPU Speeds,3.3 Ghz to 3.69 Ghz,0.0026,0.1227
+2026/4/1,Intel CPU Speeds,3.3 Ghz to 3.69 Ghz,0.0026,0.1226999999999999
 2026/4/1,Intel CPU Speeds,3.7 Ghz and above,-0.0002,0.0263
 2026/4/1,Intel CPU Speeds,Below 1.4 Ghz,-0.0007,0.0074
 2026/4/1,Intel CPU Speeds,Unspecified,0,0.0001
@@ -65834,7 +65834,7 @@ date,category,name,change,percentage
 2026/4/1,Physical CPUs,31 cpus,0,0
 2026/4/1,Physical CPUs,32 cpus,0,0.0001
 2026/4/1,Physical CPUs,36 cpus,0,0
-2026/4/1,Physical CPUs,4 cpus,-0.0057,0.1302
+2026/4/1,Physical CPUs,4 cpus,-0.0057,0.1301999999999999
 2026/4/1,Physical CPUs,40 cpus,0,0
 2026/4/1,Physical CPUs,44 cpus,0,0
 2026/4/1,Physical CPUs,48 cpus,0,0
@@ -65874,7 +65874,7 @@ date,category,name,change,percentage
 2026/4/1,System RAM,16 GB,-0.0011,0.4086
 2026/4/1,System RAM,24 GB,-0.0001,0.0197
 2026/4/1,System RAM,28 GB,0,0.0055
-2026/4/1,System RAM,32 GB,0.0093,0.3755
+2026/4/1,System RAM,32 GB,0.0093,0.3754999999999999
 2026/4/1,System RAM,4 GB,-0.0012,0.0146
 2026/4/1,System RAM,48 GB,0.0006,0.012
 2026/4/1,System RAM,60 GB,0.0001,0.0094
@@ -65902,7 +65902,7 @@ date,category,name,change,percentage
 2026/4/1,VR Headsets,Meta Quest 3S,0.0023,0.1298
 2026/4/1,VR Headsets,Meta Quest Pro,0.0008,0.0155
 2026/4/1,VR Headsets,Oculus Quest,-0.0004,0.0048
-2026/4/1,VR Headsets,Oculus Quest 2,-0.0065,0.2209
+2026/4/1,VR Headsets,Oculus Quest 2,-0.0065,0.2208999999999999
 2026/4/1,VR Headsets,Oculus Rift,-0.001,0.019
 2026/4/1,VR Headsets,Oculus Rift DK1,0.0001,0.0001
 2026/4/1,VR Headsets,Oculus Rift DK2,0.0001,0.0003
@@ -65923,7 +65923,7 @@ date,category,name,change,percentage
 2026/4/1,VRAM,1 GB,-0.0037,0.0217
 2026/4/1,VRAM,10 GB,0.0004,0.0195
 2026/4/1,VRAM,11 GB,0.001,0.0103
-2026/4/1,VRAM,12 GB,-0.0025,0.1345
+2026/4/1,VRAM,12 GB,-0.0025,0.1344999999999999
 2026/4/1,VRAM,16 GB,0.0198,0.2351
 2026/4/1,VRAM,2 GB,-0.0034,0.0454
 2026/4/1,VRAM,20 GB,0.0006,0.0125
@@ -66042,9 +66042,9 @@ date,category,name,change,percentage
 2026/4/1,Video Card Description,Other,-0.0043,0.0906
 2026/5/1,Free Hard Drive Space,1 TB to 2 TB,-0.0035,0.0958
 2026/5/1,Free Hard Drive Space,10 GB to  99 GB,0.0046,0.1619
-2026/5/1,Free Hard Drive Space,100 GB to 249 GB,0.0009,0.2356
+2026/5/1,Free Hard Drive Space,100 GB to 249 GB,0.0009,0.2355999999999999
 2026/5/1,Free Hard Drive Space,2 TB to 3 TB,-0.0013,0.0224
-2026/5/1,Free Hard Drive Space,250 GB to 499 GB,-0.0007,0.227
+2026/5/1,Free Hard Drive Space,250 GB to 499 GB,-0.0007,0.2269999999999999
 2026/5/1,Free Hard Drive Space,3 TB to 4 TB,-0.0006,0.0163
 2026/5/1,Free Hard Drive Space,500 GB to 749 GB,0.0002,0.1127
 2026/5/1,Free Hard Drive Space,750 GB to 999 GB,0.0002,0.0893
@@ -66158,15 +66158,15 @@ date,category,name,change,percentage
 2026/5/1,OS Version,Ubuntu 24.04.4 LTS 64 bit,0.0002,0.0011
 2026/5/1,OS Version,Ubuntu 26.04 LTS 64 bit,0.0007,0.0007
 2026/5/1,OS Version,Ubuntu Core 24 64 bit,0.0001,0.0014
-2026/5/1,OS Version,Windows 10 64 bit,-0.0164,0.2399
+2026/5/1,OS Version,Windows 10 64 bit,-0.0164,0.2398999999999999
 2026/5/1,OS Version,Windows 11 64 bit,0.0202,0.6976
 2026/5/1,OS Version,Windows 7 64 bit,0,0.0007
 2026/5/1,Other Settings,AES,-0.0014,0.9729
 2026/5/1,Other Settings,AVX,-0.0015,0.9714
 2026/5/1,Other Settings,AVX2,-0.0015,0.9514
-2026/5/1,Other Settings,AVX512CD,0.0038,0.2265
+2026/5/1,Other Settings,AVX512CD,0.0038,0.2264999999999999
 2026/5/1,Other Settings,AVX512ER,0,0
-2026/5/1,Other Settings,AVX512F,0.0038,0.2265
+2026/5/1,Other Settings,AVX512F,0.0038,0.2264999999999999
 2026/5/1,Other Settings,AVX512PF,0,0
 2026/5/1,Other Settings,AVX512VNNI,0.0037,0.2268
 2026/5/1,Other Settings,BMI1,-0.0014,0.9538
@@ -66223,7 +66223,7 @@ date,category,name,change,percentage
 2026/5/1,Physical CPUs,64 cpus,0,0
 2026/5/1,Physical CPUs,7 cpus,0,0.0001
 2026/5/1,Physical CPUs,76 cpus,0,0
-2026/5/1,Physical CPUs,8 cpus,0.005,0.2745
+2026/5/1,Physical CPUs,8 cpus,0.005,0.2744999999999999
 2026/5/1,Physical CPUs,9 cpus,0,0
 2026/5/1,Physical CPUs,96 cpus,0,0
 2026/5/1,Primary Display Resolution,1280 x 1024,0,0.0021
@@ -66251,7 +66251,7 @@ date,category,name,change,percentage
 2026/5/1,System RAM,16 GB,0.0028,0.4114
 2026/5/1,System RAM,24 GB,0.0009,0.0206
 2026/5/1,System RAM,28 GB,-0.0001,0.0054
-2026/5/1,System RAM,32 GB,-0.0068,0.3687
+2026/5/1,System RAM,32 GB,-0.0068,0.3686999999999999
 2026/5/1,System RAM,4 GB,0.0002,0.0148
 2026/5/1,System RAM,48 GB,-0.0003,0.0117
 2026/5/1,System RAM,60 GB,0.0003,0.0097
@@ -66482,7 +66482,7 @@ date,category,name,change,percentage
 2026/6/1,Multi-Monitor Desktop Resolution,3520 x 1080,0,0.0136
 2026/6/1,Multi-Monitor Desktop Resolution,3600 x 1080,-0.0004,0.0084
 2026/6/1,Multi-Monitor Desktop Resolution,3640 x 1920,0.0002,0.0454
-2026/6/1,Multi-Monitor Desktop Resolution,3840 x 1080,-0.0042,0.4848
+2026/6/1,Multi-Monitor Desktop Resolution,3840 x 1080,-0.0042,0.4847999999999999
 2026/6/1,Multi-Monitor Desktop Resolution,3840 x 1081,0.0002,0.011
 2026/6/1,Multi-Monitor Desktop Resolution,3840 x 1082,0.0002,0.0062
 2026/6/1,Multi-Monitor Desktop Resolution,3840 x 1083,0,0.0094
@@ -66515,7 +66515,7 @@ date,category,name,change,percentage
 2026/6/1,Multi-Monitor Desktop Resolution,7280 x 2160,0.0002,0.005
 2026/6/1,Multi-Monitor Desktop Resolution,7680 x 1440,0.0002,0.0078
 2026/6/1,Multi-Monitor Desktop Resolution,7680 x 2160,-0.0006,0.0262
-2026/6/1,Multi-Monitor Desktop Resolution,Other,0.002,0.5208
+2026/6/1,Multi-Monitor Desktop Resolution,Other,0.002,0.5207999999999999
 2026/6/1,OS Version,Arch Linux 64 bit,-0.0002,0.0033
 2026/6/1,OS Version,Bazzite 64 bit,-0.0002,0.0027
 2026/6/1,OS Version,CachyOS 64 bit,-0.0001,0.0052
@@ -66540,17 +66540,17 @@ date,category,name,change,percentage
 2026/6/1,OS Version,Ubuntu 24.04.4 LTS 64 bit,-0.0001,0.001
 2026/6/1,OS Version,Ubuntu 26.04 LTS 64 bit,0.0002,0.0009
 2026/6/1,OS Version,Ubuntu Core 24 64 bit,-0.0003,0.0011
-2026/6/1,OS Version,Windows 10 64 bit,-0.0043,0.2356
+2026/6/1,OS Version,Windows 10 64 bit,-0.0043,0.2355999999999999
 2026/6/1,OS Version,Windows 11 64 bit,0.0068,0.7044
 2026/6/1,OS Version,Windows 7 64 bit,0,0.0007
 2026/6/1,Other Settings,AES,-0.0001,0.9728
 2026/6/1,Other Settings,AVX,-0.0001,0.9713
 2026/6/1,Other Settings,AVX2,0.0005,0.9519
-2026/6/1,Other Settings,AVX512CD,0.005,0.2315
+2026/6/1,Other Settings,AVX512CD,0.005,0.2314999999999999
 2026/6/1,Other Settings,AVX512ER,0,0
-2026/6/1,Other Settings,AVX512F,0.005,0.2315
+2026/6/1,Other Settings,AVX512F,0.005,0.2314999999999999
 2026/6/1,Other Settings,AVX512PF,0,0
-2026/6/1,Other Settings,AVX512VNNI,0.0052,0.232
+2026/6/1,Other Settings,AVX512VNNI,0.0052,0.2319999999999999
 2026/6/1,Other Settings,BMI1,0,0.9538
 2026/6/1,Other Settings,BMI2,0.0003,0.951
 2026/6/1,Other Settings,CMPXCHG16B,-0.0006,0.9812
@@ -66561,7 +66561,7 @@ date,category,name,change,percentage
 2026/6/1,Other Settings,LAHF / SAHF,-0.0006,0.9812
 2026/6/1,Other Settings,NTFS,0.0025,0.9401
 2026/6/1,Other Settings,PrefetchW,0,0
-2026/6/1,Other Settings,SHA,0.0045,0.7867
+2026/6/1,Other Settings,SHA,0.0045,0.7867000000000001
 2026/6/1,Other Settings,SSE2,-0.0006,0.9812
 2026/6/1,Other Settings,SSE3,-0.0006,0.9812
 2026/6/1,Other Settings,SSE4.1,-0.0005,0.9802
@@ -66643,7 +66643,7 @@ date,category,name,change,percentage
 2026/6/1,System RAM,Other,-0.0002,0.0061
 2026/6/1,Total Hard Drive Space,10 GB to  99 GB,-0.0003,0.0018
 2026/6/1,Total Hard Drive Space,100 GB to 249 GB,-0.0012,0.0549
-2026/6/1,Total Hard Drive Space,250 GB to 499 GB,0.001,0.1781
+2026/6/1,Total Hard Drive Space,250 GB to 499 GB,0.001,0.1780999999999999
 2026/6/1,Total Hard Drive Space,500 GB to 749 GB,-0.0003,0.0244
 2026/6/1,Total Hard Drive Space,750 GB to 999 GB,0.008,0.2475
 2026/6/1,Total Hard Drive Space,Above 1 TB,-0.0073,0.493
@@ -66674,7 +66674,7 @@ date,category,name,change,percentage
 2026/6/1,VR Headsets,Sony PS VR2,0.0012,0.0218
 2026/6/1,VR Headsets,Sony PlayStation VR,0,0.0003
 2026/6/1,VR Headsets,Steam users with VR Headsets,-0.0006,0.0153
-2026/6/1,VR Headsets,Valve Index HMD,-0.0004,0.1129
+2026/6/1,VR Headsets,Valve Index HMD,-0.0004,0.1128999999999999
 2026/6/1,VR Headsets,Varjo Aero,0.0002,0.0006
 2026/6/1,VR Headsets,Windows Mixed Reality,0.0003,0.0192
 2026/6/1,VR Headsets,iVRy,-0.0005,0.0037
@@ -66845,7 +66845,7 @@ date,category,name,change,percentage
 2026/7/1,Language,Portuguese-Brazil,0.0038,0.0438
 2026/7/1,Language,Romanian,0,0.0012
 2026/7/1,Language,Russian,-0.0031,0.093
-2026/7/1,Language,Simplified Chinese,-0.0167,0.2252
+2026/7/1,Language,Simplified Chinese,-0.0167,0.2251999999999999
 2026/7/1,Language,Spanish - Latin America,0.0008,0.0089
 2026/7/1,Language,Spanish - Spain,0.0032,0.0491
 2026/7/1,Language,Swedish,0.0001,0.0026
@@ -66977,7 +66977,7 @@ date,category,name,change,percentage
 2026/7/1,Physical CPUs,32 cpus,0,0.0001
 2026/7/1,Physical CPUs,36 cpus,0,0
 2026/7/1,Physical CPUs,38 cpus,0,0
-2026/7/1,Physical CPUs,4 cpus,0.0021,0.1312
+2026/7/1,Physical CPUs,4 cpus,0.0021,0.1311999999999999
 2026/7/1,Physical CPUs,40 cpus,0,0
 2026/7/1,Physical CPUs,44 cpus,0,0
 2026/7/1,Physical CPUs,48 cpus,0,0
@@ -67026,10 +67026,10 @@ date,category,name,change,percentage
 2026/7/1,System RAM,Other,0.0002,0.0063
 2026/7/1,Total Hard Drive Space,10 GB to  99 GB,0.0002,0.002
 2026/7/1,Total Hard Drive Space,100 GB to 249 GB,0.0024,0.0573
-2026/7/1,Total Hard Drive Space,250 GB to 499 GB,0.0025,0.1806
+2026/7/1,Total Hard Drive Space,250 GB to 499 GB,0.0025,0.1805999999999999
 2026/7/1,Total Hard Drive Space,500 GB to 749 GB,0,0.0244
 2026/7/1,Total Hard Drive Space,750 GB to 999 GB,-0.0053,0.2422
-2026/7/1,Total Hard Drive Space,Above 1 TB,0.0003,0.4933
+2026/7/1,Total Hard Drive Space,Above 1 TB,0.0003,0.4932999999999999
 2026/7/1,Total Hard Drive Space,Less than 10 GB,0,0
 2026/7/1,Total Hard Drive Space,Unspecified,0,0.0002
 2026/7/1,VR Headsets,Bigscreen Beyond,0,0.0122
@@ -67250,7 +67250,7 @@ date,category,name,change,percentage
 2026/8/1,Multi-Monitor Desktop Resolution,3520 x 1080,-0.0008,0.0132
 2026/8/1,Multi-Monitor Desktop Resolution,3600 x 1080,0,0.0084
 2026/8/1,Multi-Monitor Desktop Resolution,3640 x 1920,-0.0002,0.0458
-2026/8/1,Multi-Monitor Desktop Resolution,3840 x 1080,-0.0044,0.4762
+2026/8/1,Multi-Monitor Desktop Resolution,3840 x 1080,-0.0044,0.4761999999999999
 2026/8/1,Multi-Monitor Desktop Resolution,3840 x 1081,-0.0008,0.0104
 2026/8/1,Multi-Monitor Desktop Resolution,3840 x 1082,-0.0002,0.0058
 2026/8/1,Multi-Monitor Desktop Resolution,3840 x 1083,-0.0004,0.0092
@@ -67268,7 +67268,7 @@ date,category,name,change,percentage
 2026/8/1,Multi-Monitor Desktop Resolution,4880 x 2560,-0.0002,0.005
 2026/8/1,Multi-Monitor Desktop Resolution,4920 x 1920,0,0.008
 2026/8/1,Multi-Monitor Desktop Resolution,4920 x 2160,0,0.006
-2026/8/1,Multi-Monitor Desktop Resolution,5120 x 1440,0.0004,0.1062
+2026/8/1,Multi-Monitor Desktop Resolution,5120 x 1440,0.0004,0.1061999999999999
 2026/8/1,Multi-Monitor Desktop Resolution,5120 x 1600,0.0006,0.0094
 2026/8/1,Multi-Monitor Desktop Resolution,5120 x 2880,-0.0004,0.0062
 2026/8/1,Multi-Monitor Desktop Resolution,5280 x 2560,0,0.0054
@@ -67308,7 +67308,7 @@ date,category,name,change,percentage
 2026/8/1,OS Version,Ubuntu 24.04.4 LTS 64 bit,-0.0001,0.001
 2026/8/1,OS Version,Ubuntu 26.04 LTS 64 bit,-0.0001,0.0011
 2026/8/1,OS Version,Ubuntu Core 24 64 bit,-0.0001,0.0011
-2026/8/1,OS Version,Windows 10 64 bit,-0.004,0.229
+2026/8/1,OS Version,Windows 10 64 bit,-0.004,0.2289999999999999
 2026/8/1,OS Version,Windows 11 64 bit,0.0071,0.7097
 2026/8/1,OS Version,Windows 7 64 bit,-0.0002,0.0006
 2026/8/1,Other Settings,AES,0.0021,0.9736
@@ -67461,7 +67461,7 @@ date,category,name,change,percentage
 2026/8/1,VRAM,4 GB,-0.0025,0.0569
 2026/8/1,VRAM,512 MB,0,0.0267
 2026/8/1,VRAM,6 GB,-0.0035,0.053
-2026/8/1,VRAM,8 GB,0.0042,0.2574
+2026/8/1,VRAM,8 GB,0.0042,0.2573999999999999
 2026/8/1,VRAM,Other,0.0035,0.0171
 2026/8/1,Video Card Description,AMD AMD Custom GPU 0405,-0.0005,0.0036
 2026/8/1,Video Card Description,AMD Radeon (TM) Graphics,-0.0001,0.0044
@@ -67651,7 +67651,7 @@ date,category,name,change,percentage
 2026/9/1,Multi-Monitor Desktop Resolution,4880 x 2560,0.0004,0.0054
 2026/9/1,Multi-Monitor Desktop Resolution,4920 x 1920,-0.0004,0.0076
 2026/9/1,Multi-Monitor Desktop Resolution,4920 x 2160,0.0004,0.0064
-2026/9/1,Multi-Monitor Desktop Resolution,5120 x 1440,0.0024,0.1086
+2026/9/1,Multi-Monitor Desktop Resolution,5120 x 1440,0.0024,0.1085999999999999
 2026/9/1,Multi-Monitor Desktop Resolution,5120 x 1600,0.001,0.0104
 2026/9/1,Multi-Monitor Desktop Resolution,5120 x 2880,0,0.0062
 2026/9/1,Multi-Monitor Desktop Resolution,5280 x 2560,0.0004,0.0058
@@ -67767,7 +67767,7 @@ date,category,name,change,percentage
 2026/9/1,Primary Display Resolution,1512 x 982,-0.0003,0.0028
 2026/9/1,Primary Display Resolution,1600 x 900,-0.0009,0.0058
 2026/9/1,Primary Display Resolution,1680 x 1050,-0.0004,0.0036
-2026/9/1,Primary Display Resolution,1920 x 1080,-0.0261,0.4791
+2026/9/1,Primary Display Resolution,1920 x 1080,-0.0261,0.4790999999999999
 2026/9/1,Primary Display Resolution,1920 x 1200,-0.002,0.0256
 2026/9/1,Primary Display Resolution,2560 x 1080,-0.0006,0.0061
 2026/9/1,Primary Display Resolution,2560 x 1440,0.0518,0.2704
@@ -67781,7 +67781,7 @@ date,category,name,change,percentage
 2026/9/1,System RAM,12 GB,-0.0029,0.0212
 2026/9/1,System RAM,16 GB,-0.0338,0.3782
 2026/9/1,System RAM,24 GB,0.0034,0.0256
-2026/9/1,System RAM,32 GB,0.0477,0.4222
+2026/9/1,System RAM,32 GB,0.0477,0.4221999999999999
 2026/9/1,System RAM,4 GB,-0.0023,0.0115
 2026/9/1,System RAM,48 GB,0.0026,0.0146
 2026/9/1,System RAM,60 GB,-0.0005,0.0092
@@ -67795,7 +67795,7 @@ date,category,name,change,percentage
 2026/9/1,Total Hard Drive Space,250 GB to 499 GB,-0.0183,0.1586
 2026/9/1,Total Hard Drive Space,500 GB to 749 GB,-0.0025,0.0217
 2026/9/1,Total Hard Drive Space,750 GB to 999 GB,-0.0196,0.2271
-2026/9/1,Total Hard Drive Space,Above 1 TB,0.0379,0.533
+2026/9/1,Total Hard Drive Space,Above 1 TB,0.0379,0.5329999999999999
 2026/9/1,Total Hard Drive Space,Less than 10 GB,0,0
 2026/9/1,Total Hard Drive Space,Unspecified,0.0109,0.0117
 2026/9/1,VR Headsets,Bigscreen Beyond,0.0002,0.0127
@@ -67805,7 +67805,7 @@ date,category,name,change,percentage
 2026/9/1,VR Headsets,HTC Vive Focus Vision,-0.0001,0.0026
 2026/9/1,VR Headsets,HTC Vive Pro,0.0009,0.0072
 2026/9/1,VR Headsets,HTC Vive Pro 2,0.0009,0.0058
-2026/9/1,VR Headsets,Meta Quest 3,0.0089,0.269
+2026/9/1,VR Headsets,Meta Quest 3,0.0089,0.2689999999999999
 2026/9/1,VR Headsets,Meta Quest 3S,-0.0042,0.1107
 2026/9/1,VR Headsets,Meta Quest Pro,0.0001,0.0153
 2026/9/1,VR Headsets,Oculus Quest,-0.0001,0.0043
@@ -67946,3 +67946,769 @@ date,category,name,change,percentage
 2026/9/1,Video Card Description,NVIDIA GeForce RTX 5090,-0.0003,0.0038
 2026/9/1,Video Card Description,Other,-0.0058,0.0882
 2026/9/1,Video Card Description,Steam Deck GPU,-0.0015,0.0028
+2026/10/1,Free Hard Drive Space,1 TB to 2 TB,-0.0039,0.092
+2026/10/1,Free Hard Drive Space,10 GB to  99 GB,0.0159,0.1596
+2026/10/1,Free Hard Drive Space,100 GB to 249 GB,0.0185,0.2387999999999999
+2026/10/1,Free Hard Drive Space,2 TB to 3 TB,-0.0055,0.0226
+2026/10/1,Free Hard Drive Space,250 GB to 499 GB,0.013,0.2324
+2026/10/1,Free Hard Drive Space,3 TB to 4 TB,-0.0051,0.016
+2026/10/1,Free Hard Drive Space,500 GB to 749 GB,0.0049,0.1128999999999999
+2026/10/1,Free Hard Drive Space,750 GB to 999 GB,0.0049,0.0878
+2026/10/1,Free Hard Drive Space,Above 4 TB,-0.0438,0.029
+2026/10/1,Free Hard Drive Space,Less than 10 GB,0.0013,0.0089
+2026/10/1,Free Hard Drive Space,Unspecified,0,0
+2026/10/1,Intel CPU Speeds,1.4 Ghz to 1.49 Ghz,0.0002,0.0014
+2026/10/1,Intel CPU Speeds,1.5 Ghz to 1.69 Ghz,0.0003,0.0018
+2026/10/1,Intel CPU Speeds,1.7 Ghz to 1.99 Ghz,0.0013,0.01
+2026/10/1,Intel CPU Speeds,2.0 Ghz to 2.29 Ghz,-0.0013,0.0285
+2026/10/1,Intel CPU Speeds,2.3 Ghz to 2.69 Ghz,0.0009,0.1957
+2026/10/1,Intel CPU Speeds,2.7 Ghz to 2.99 Ghz,0.0003,0.0795
+2026/10/1,Intel CPU Speeds,3.0 Ghz to 3.29 Ghz,0.0044,0.0501
+2026/10/1,Intel CPU Speeds,3.3 Ghz to 3.69 Ghz,-0.0049,0.1147
+2026/10/1,Intel CPU Speeds,3.7 Ghz and above,0.0021,0.0269
+2026/10/1,Intel CPU Speeds,Below 1.4 Ghz,0.0013,0.0078
+2026/10/1,Intel CPU Speeds,Unspecified,0,0
+2026/10/1,Language,Arabic,0,0
+2026/10/1,Language,Bulgarian,0.0001,0.0005
+2026/10/1,Language,Czech,0.0008,0.0058
+2026/10/1,Language,Danish,0.0003,0.0022
+2026/10/1,Language,Dutch,0.0004,0.0027
+2026/10/1,Language,English,0.0484,0.3903999999999999
+2026/10/1,Language,Finnish,0.0002,0.0015
+2026/10/1,Language,French,0.0033,0.0241
+2026/10/1,Language,German,0.0041,0.0289
+2026/10/1,Language,Greek,0.0001,0.0006
+2026/10/1,Language,Hungarian,0.0007,0.0039
+2026/10/1,Language,Indonesian,0.0001,0.0016
+2026/10/1,Language,Italian,0.0008,0.0064
+2026/10/1,Language,Japanese,0.0006,0.0247
+2026/10/1,Language,Korean,-0.0001,0.0136
+2026/10/1,Language,Malay,0,0
+2026/10/1,Language,Norwegian,0.0001,0.0012
+2026/10/1,Language,Polish,0.0024,0.0173
+2026/10/1,Language,Portuguese - Portugal,0.0005,0.0036
+2026/10/1,Language,Portuguese-Brazil,0.0076,0.0446
+2026/10/1,Language,Romanian,0.0003,0.0013
+2026/10/1,Language,Russian,0.0109,0.1014
+2026/10/1,Language,Simplified Chinese,-0.0941,0.2198
+2026/10/1,Language,Spanish - Latin America,0.0014,0.0089
+2026/10/1,Language,Spanish - Spain,0.0075,0.0483
+2026/10/1,Language,Swedish,0.0004,0.0027
+2026/10/1,Language,Thai,0.0001,0.0083
+2026/10/1,Language,Traditional Chinese,0.0003,0.013
+2026/10/1,Language,Turkish,0.0026,0.0135
+2026/10/1,Language,Ukrainian,0.0007,0.0073
+2026/10/1,Language,Vietnamese,-0.0005,0.002
+2026/10/1,Multi-Monitor Desktop Resolution,1920 x 2160,-0.0004,0.0148
+2026/10/1,Multi-Monitor Desktop Resolution,2560 x 2520,-0.0002,0.0116
+2026/10/1,Multi-Monitor Desktop Resolution,3000 x 1920,0.001,0.059
+2026/10/1,Multi-Monitor Desktop Resolution,3200 x 1080,0.0002,0.0138
+2026/10/1,Multi-Monitor Desktop Resolution,3280 x 1080,0.0006,0.0098
+2026/10/1,Multi-Monitor Desktop Resolution,3286 x 1080,-0.0002,0.0204
+2026/10/1,Multi-Monitor Desktop Resolution,3360 x 1080,0.0002,0.0098
+2026/10/1,Multi-Monitor Desktop Resolution,3440 x 2520,-0.0002,0.0062
+2026/10/1,Multi-Monitor Desktop Resolution,3440 x 2880,0.0002,0.0048
+2026/10/1,Multi-Monitor Desktop Resolution,3520 x 1080,0.0004,0.0134
+2026/10/1,Multi-Monitor Desktop Resolution,3600 x 1080,0.0004,0.0078
+2026/10/1,Multi-Monitor Desktop Resolution,3640 x 1920,0.0002,0.0482
+2026/10/1,Multi-Monitor Desktop Resolution,3840 x 1080,-0.003,0.4679999999999999
+2026/10/1,Multi-Monitor Desktop Resolution,3840 x 1081,-0.0004,0.0102
+2026/10/1,Multi-Monitor Desktop Resolution,3840 x 1082,-0.0004,0.0056
+2026/10/1,Multi-Monitor Desktop Resolution,3840 x 1083,-0.0004,0.0092
+2026/10/1,Multi-Monitor Desktop Resolution,3840 x 1084,-0.0004,0.0066
+2026/10/1,Multi-Monitor Desktop Resolution,3840 x 1085,0,0.006
+2026/10/1,Multi-Monitor Desktop Resolution,3840 x 1086,-0.0004,0.005
+2026/10/1,Multi-Monitor Desktop Resolution,3840 x 1200,0.0002,0.0188
+2026/10/1,Multi-Monitor Desktop Resolution,3840 x 2160,0.0008,0.01
+2026/10/1,Multi-Monitor Desktop Resolution,4000 x 2560,-0.0004,0.0188
+2026/10/1,Multi-Monitor Desktop Resolution,4480 x 1080,0,0.0114
+2026/10/1,Multi-Monitor Desktop Resolution,4480 x 1440,-0.001,0.2814
+2026/10/1,Multi-Monitor Desktop Resolution,4480 x 1445,0,0.005
+2026/10/1,Multi-Monitor Desktop Resolution,4480 x 1600,-0.0004,0.0126
+2026/10/1,Multi-Monitor Desktop Resolution,4520 x 1920,0.0002,0.0094
+2026/10/1,Multi-Monitor Desktop Resolution,4880 x 2560,-0.0002,0.0052
+2026/10/1,Multi-Monitor Desktop Resolution,4920 x 1920,0.0004,0.008
+2026/10/1,Multi-Monitor Desktop Resolution,4920 x 2160,-0.0002,0.0062
+2026/10/1,Multi-Monitor Desktop Resolution,5120 x 1440,-0.0004,0.1082
+2026/10/1,Multi-Monitor Desktop Resolution,5120 x 1600,-0.001,0.0094
+2026/10/1,Multi-Monitor Desktop Resolution,5120 x 2880,0.0004,0.0066
+2026/10/1,Multi-Monitor Desktop Resolution,5280 x 2560,-0.0004,0.0054
+2026/10/1,Multi-Monitor Desktop Resolution,5360 x 1440,0.0014,0.0354
+2026/10/1,Multi-Monitor Desktop Resolution,5560 x 1920,0.0002,0.0066
+2026/10/1,Multi-Monitor Desktop Resolution,5760 x 1080,-0.0002,0.0234
+2026/10/1,Multi-Monitor Desktop Resolution,5760 x 2160,-0.0006,0.0474
+2026/10/1,Multi-Monitor Desktop Resolution,6000 x 1440,0.0004,0.016
+2026/10/1,Multi-Monitor Desktop Resolution,6400 x 1440,0,0.0172
+2026/10/1,Multi-Monitor Desktop Resolution,6400 x 2160,-0.0008,0.0364
+2026/10/1,Multi-Monitor Desktop Resolution,7040 x 1440,-0.0004,0.0062
+2026/10/1,Multi-Monitor Desktop Resolution,7280 x 2160,-0.0002,0.0046
+2026/10/1,Multi-Monitor Desktop Resolution,7680 x 1440,0.0002,0.0082
+2026/10/1,Multi-Monitor Desktop Resolution,7680 x 2160,-0.0002,0.027
+2026/10/1,Multi-Monitor Desktop Resolution,Other,0.0092,0.525
+2026/10/1,OS Version,Arch Linux 64 bit,0.0002,0.0035
+2026/10/1,OS Version,Bazzite 64 bit,0.0006,0.0027
+2026/10/1,OS Version,CachyOS 64 bit,0.001,0.0065
+2026/10/1,OS Version,Debian GNU/Linux 13 (trixie) 64 bit,0.0002,0.0007
+2026/10/1,OS Version,EndeavourOS Linux 64 bit,-0.0001,0.0005
+2026/10/1,OS Version,Fedora Linux 44 (KDE Plasma Desktop Edition) 64 bit,0.0002,0.0011
+2026/10/1,OS Version,Fedora Linux 44 (Workstation Edition) 64 bit,0.0007,0.0007
+2026/10/1,OS Version,Freedesktop SDK 26.08 (Flatpak runtime) 64 bit,0.0016,0.0016
+2026/10/1,OS Version,Linux Mint 22.3 64 bit,0.0006,0.0033
+2026/10/1,OS Version,MacOS 26.5.1 64 bit,-0.0001,0.0009
+2026/10/1,OS Version,MacOS 26.5.2 64 bit,-0.0005,0.0012
+2026/10/1,OS Version,MacOS 26.6.0 64 bit,0.0006,0.0006
+2026/10/1,OS Version,MacOS 26.6.2 64 bit,-0.0013,0.0056
+2026/10/1,OS Version,MacOS 26.7.1 64 bit,0.0005,0.0005
+2026/10/1,OS Version,MacOS 27.0.0 64 bit,-0.0004,0.0015
+2026/10/1,OS Version,MacOS 27.0.1 64 bit,0.0047,0.0047
+2026/10/1,OS Version,MacOS 27.2.0 64 bit,0.0006,0.0006
+2026/10/1,OS Version,Nobara Linux 44 (KDE Plasma Desktop Edition) 64 bit,0.0001,0.0006
+2026/10/1,OS Version,Pop!_OS 24.04 LTS 64 bit,0.0005,0.0005
+2026/10/1,OS Version,SteamOS 64 bit,0.0032,0.0032
+2026/10/1,OS Version,SteamOS Holo 64 bit,0.0002,0.0055
+2026/10/1,OS Version,Ubuntu 24.04.5 LTS 64 bit,0.0006,0.0006
+2026/10/1,OS Version,Ubuntu 26.04.1 LTS 64 bit,0.0005,0.0014
+2026/10/1,OS Version,Ubuntu Core 24 64 bit,0.0003,0.0012
+2026/10/1,OS Version,Windows 10 64 bit,-0.025,0.2110999999999999
+2026/10/1,OS Version,Windows 11 64 bit,0.0117,0.7251000000000001
+2026/10/1,OS Version,Windows 7 64 bit,0.0006,0.0006
+2026/10/1,Other Settings,AES,-0.0051,0.9712
+2026/10/1,Other Settings,AVX,-0.0054,0.97
+2026/10/1,Other Settings,AVX2,-0.0078,0.9517
+2026/10/1,Other Settings,AVX512CD,-0.0318,0.2428
+2026/10/1,Other Settings,AVX512ER,0,0
+2026/10/1,Other Settings,AVX512F,-0.0318,0.2428
+2026/10/1,Other Settings,AVX512PF,0,0
+2026/10/1,Other Settings,AVX512VNNI,-0.0325,0.2430999999999999
+2026/10/1,Other Settings,BMI1,-0.0075,0.9539
+2026/10/1,Other Settings,BMI2,-0.0079,0.9512
+2026/10/1,Other Settings,CMPXCHG16B,-0.0041,0.979
+2026/10/1,Other Settings,F16C,-0.0062,0.9641
+2026/10/1,Other Settings,FCMOV,0.0083,0.0444
+2026/10/1,Other Settings,FMA,-0.0076,0.9536
+2026/10/1,Other Settings,HyperThreading,-0.011,0.8759999999999999
+2026/10/1,Other Settings,LAHF / SAHF,-0.0041,0.979
+2026/10/1,Other Settings,NTFS,-0.0133,0.9362
+2026/10/1,Other Settings,PrefetchW,0,0
+2026/10/1,Other Settings,SHA,-0.0211,0.7943000000000001
+2026/10/1,Other Settings,SSE2,-0.0042,0.979
+2026/10/1,Other Settings,SSE3,-0.0042,0.979
+2026/10/1,Other Settings,SSE4.1,-0.0043,0.9781
+2026/10/1,Other Settings,SSE4.2,-0.0043,0.9778
+2026/10/1,Other Settings,SSE4a,-0.0089,0.4607
+2026/10/1,Other Settings,SSSE3,-0.0042,0.9784
+2026/10/1,Physical CPUs,1 cpu,0,0.0002
+2026/10/1,Physical CPUs,10 cpus,-0.0071,0.0748
+2026/10/1,Physical CPUs,11 cpus,0.0001,0.0004
+2026/10/1,Physical CPUs,112 cpus,0,0
+2026/10/1,Physical CPUs,12 cpus,0.0019,0.0497
+2026/10/1,Physical CPUs,128 cpus,0,0
+2026/10/1,Physical CPUs,13 cpus,0,0
+2026/10/1,Physical CPUs,14 cpus,-0.0049,0.0474
+2026/10/1,Physical CPUs,15 cpus,0.0001,0.0004
+2026/10/1,Physical CPUs,16 cpus,0.0008,0.0586
+2026/10/1,Physical CPUs,17 cpus,0,0
+2026/10/1,Physical CPUs,18 cpus,0.0002,0.003
+2026/10/1,Physical CPUs,19 cpus,0,0
+2026/10/1,Physical CPUs,2 cpus,0.0039,0.0284
+2026/10/1,Physical CPUs,20 cpus,0.0007,0.0216
+2026/10/1,Physical CPUs,21 cpus,0,0
+2026/10/1,Physical CPUs,22 cpus,0,0.0001
+2026/10/1,Physical CPUs,23 cpus,0,0
+2026/10/1,Physical CPUs,24 cpus,0.0013,0.0291
+2026/10/1,Physical CPUs,26 cpus,0,0
+2026/10/1,Physical CPUs,27 cpus,0,0
+2026/10/1,Physical CPUs,28 cpus,0,0.0001
+2026/10/1,Physical CPUs,3 cpus,0.0001,0.0008
+2026/10/1,Physical CPUs,30 cpus,0,0
+2026/10/1,Physical CPUs,32 cpus,0,0.0001
+2026/10/1,Physical CPUs,36 cpus,0.0001,0.0001
+2026/10/1,Physical CPUs,38 cpus,0,0
+2026/10/1,Physical CPUs,4 cpus,0.0157,0.1235999999999999
+2026/10/1,Physical CPUs,40 cpus,0,0
+2026/10/1,Physical CPUs,44 cpus,0,0
+2026/10/1,Physical CPUs,48 cpus,0,0
+2026/10/1,Physical CPUs,5 cpus,0.0002,0.0018
+2026/10/1,Physical CPUs,52 cpus,0,0
+2026/10/1,Physical CPUs,56 cpus,0,0
+2026/10/1,Physical CPUs,6 cpus,0.0006,0.2729
+2026/10/1,Physical CPUs,60 cpus,0,0
+2026/10/1,Physical CPUs,64 cpus,0,0
+2026/10/1,Physical CPUs,7 cpus,0.0001,0.0001
+2026/10/1,Physical CPUs,8 cpus,-0.0138,0.2868
+2026/10/1,Physical CPUs,86 cpus,0,0
+2026/10/1,Physical CPUs,9 cpus,0,0
+2026/10/1,Physical CPUs,96 cpus,0,0
+2026/10/1,Primary Display Resolution,1280 x 720,0.0025,0.0025
+2026/10/1,Primary Display Resolution,1280 x 800,0.0008,0.0031
+2026/10/1,Primary Display Resolution,1360 x 768,0.0006,0.0041
+2026/10/1,Primary Display Resolution,1366 x 768,0.0033,0.0225
+2026/10/1,Primary Display Resolution,1440 x 900,0.001,0.0072
+2026/10/1,Primary Display Resolution,1470 x 956,0.0009,0.0049
+2026/10/1,Primary Display Resolution,1512 x 982,0.0007,0.0035
+2026/10/1,Primary Display Resolution,1600 x 900,0.0008,0.0066
+2026/10/1,Primary Display Resolution,1680 x 1050,0.0004,0.004
+2026/10/1,Primary Display Resolution,1920 x 1080,0.0232,0.5023
+2026/10/1,Primary Display Resolution,1920 x 1200,0.0041,0.0297
+2026/10/1,Primary Display Resolution,2560 x 1080,0.0007,0.0068
+2026/10/1,Primary Display Resolution,2560 x 1440,-0.0522,0.2182
+2026/10/1,Primary Display Resolution,2560 x 1600,0.0024,0.0546
+2026/10/1,Primary Display Resolution,2880 x 1800,0.0007,0.0054
+2026/10/1,Primary Display Resolution,3440 x 1440,0.0032,0.0323
+2026/10/1,Primary Display Resolution,3840 x 2160,0.0026,0.0505
+2026/10/1,Primary Display Resolution,5120 x 1440,0.0005,0.0042
+2026/10/1,Primary Display Resolution,800 x 1280,0.0018,0.0048
+2026/10/1,Primary Display Resolution,Other,0.0021,0.033
+2026/10/1,System RAM,12 GB,0.0033,0.0245
+2026/10/1,System RAM,16 GB,0.036,0.4142
+2026/10/1,System RAM,24 GB,-0.0025,0.0231
+2026/10/1,System RAM,28 GB,0.0053,0.0053
+2026/10/1,System RAM,32 GB,-0.0516,0.3706
+2026/10/1,System RAM,4 GB,0.002,0.0135
+2026/10/1,System RAM,48 GB,-0.0027,0.0119
+2026/10/1,System RAM,60 GB,0.0007,0.0099
+2026/10/1,System RAM,64 GB,0.0023,0.0394
+2026/10/1,System RAM,8 GB,0.0105,0.0752
+2026/10/1,System RAM,Less than 4 GB,0,0.0002
+2026/10/1,System RAM,More than 64 GB,0.0007,0.006
+2026/10/1,System RAM,Other,-0.0037,0.0064
+2026/10/1,Total Hard Drive Space,10 GB to  99 GB,0.0004,0.0018
+2026/10/1,Total Hard Drive Space,100 GB to 249 GB,0.0089,0.0554
+2026/10/1,Total Hard Drive Space,250 GB to 499 GB,0.023,0.1816
+2026/10/1,Total Hard Drive Space,500 GB to 749 GB,0.0023,0.024
+2026/10/1,Total Hard Drive Space,750 GB to 999 GB,0.0236,0.2507
+2026/10/1,Total Hard Drive Space,Above 1 TB,-0.0468,0.4861999999999999
+2026/10/1,Total Hard Drive Space,Less than 10 GB,0,0
+2026/10/1,Total Hard Drive Space,Unspecified,-0.0115,0.0002
+2026/10/1,VR Headsets,Bigscreen Beyond,0.0003,0.0131
+2026/10/1,VR Headsets,HTC VIVE Focus Vision,0.0003,0.0032
+2026/10/1,VR Headsets,HTC VIVE XR Elite,0,0.0016
+2026/10/1,VR Headsets,HTC Vive,-0.0026,0.02
+2026/10/1,VR Headsets,HTC Vive Cosmos,0.0002,0.0017
+2026/10/1,VR Headsets,HTC Vive Pro,-0.0003,0.0069
+2026/10/1,VR Headsets,HTC Vive Pro 2,-0.0009,0.0049
+2026/10/1,VR Headsets,Meta Quest 3,0.0036,0.2727
+2026/10/1,VR Headsets,Meta Quest 3S,-0.0004,0.1104
+2026/10/1,VR Headsets,Meta Quest Pro,0.0005,0.0158
+2026/10/1,VR Headsets,Oculus Quest,0.0001,0.0044
+2026/10/1,VR Headsets,Oculus Quest 2,-0.0357,0.2223
+2026/10/1,VR Headsets,Oculus Rift,-0.0013,0.0167
+2026/10/1,VR Headsets,Oculus Rift DK2,0.0002,0.0003
+2026/10/1,VR Headsets,Oculus Rift S,-0.0014,0.0326
+2026/10/1,VR Headsets,Other,0.0127,0.0276
+2026/10/1,VR Headsets,Pico 4,-0.0026,0.045
+2026/10/1,VR Headsets,Pico Neo 3,0,0.0065
+2026/10/1,VR Headsets,Pimax HMD,0.0004,0.0071
+2026/10/1,VR Headsets,Riftcat Vridge,-0.0004,0.001
+2026/10/1,VR Headsets,Sony PS VR2,0.001,0.0241
+2026/10/1,VR Headsets,Sony PlayStation VR,0,0.0002
+2026/10/1,VR Headsets,Steam users with VR Headsets,0.004,0.0175
+2026/10/1,VR Headsets,Valve Index HMD,-0.0093,0.099
+2026/10/1,VR Headsets,Valve Steam Frame,0.0372,0.0413
+2026/10/1,VR Headsets,Varjo Aero,0,0.0004
+2026/10/1,VR Headsets,Windows Mixed Reality,-0.0006,0.0179
+2026/10/1,VR Headsets,iVRy,-0.0007,0.0033
+2026/10/1,VRAM,1 GB,0.0002,0.0146
+2026/10/1,VRAM,10 GB,-0.0007,0.0184
+2026/10/1,VRAM,11 GB,0.0011,0.0094
+2026/10/1,VRAM,12 GB,-0.0015,0.1291
+2026/10/1,VRAM,16 GB,-0.0086,0.2635
+2026/10/1,VRAM,2 GB,0.0009,0.0378
+2026/10/1,VRAM,20 GB,-0.0011,0.0128
+2026/10/1,VRAM,22 GB,-0.0007,0.0097
+2026/10/1,VRAM,24 GB,-0.001,0.054
+2026/10/1,VRAM,3 GB,0.001,0.013
+2026/10/1,VRAM,32 GB,-0.0001,0.014
+2026/10/1,VRAM,4 GB,0.0041,0.0554
+2026/10/1,VRAM,512 MB,0.0021,0.0281
+2026/10/1,VRAM,6 GB,0.0008,0.052
+2026/10/1,VRAM,64 GB,0.0002,0.0052
+2026/10/1,VRAM,8 GB,0.0021,0.2692
+2026/10/1,VRAM,Other,0.0012,0.0138
+2026/10/1,Video Card Description,AMD AMD Custom GPU 0405,0.0013,0.0036
+2026/10/1,Video Card Description,AMD Radeon (TM) Graphics,0.0008,0.0048
+2026/10/1,Video Card Description,AMD Radeon 610M,0.0005,0.004
+2026/10/1,Video Card Description,AMD Radeon 780M Graphics,0.0007,0.0039
+2026/10/1,Video Card Description,AMD Radeon Graphics,0.0021,0.0164
+2026/10/1,Video Card Description,AMD Radeon RX 550,0.0003,0.002
+2026/10/1,Video Card Description,AMD Radeon RX 570,0.0004,0.0033
+2026/10/1,Video Card Description,AMD Radeon RX 5700 XT,0.0006,0.0056
+2026/10/1,Video Card Description,AMD Radeon RX 580,0.0006,0.0053
+2026/10/1,Video Card Description,AMD Radeon RX 580 2048SP,0.0006,0.0056
+2026/10/1,Video Card Description,AMD Radeon RX 6500 XT,0.0001,0.0017
+2026/10/1,Video Card Description,AMD Radeon RX 6600,0.0008,0.0079
+2026/10/1,Video Card Description,AMD Radeon RX 6600 XT,0.0002,0.0031
+2026/10/1,Video Card Description,AMD Radeon RX 6650 XT,0.0002,0.0024
+2026/10/1,Video Card Description,AMD Radeon RX 6700 XT,0.0004,0.0051
+2026/10/1,Video Card Description,AMD Radeon RX 6750 XT,0.0003,0.003
+2026/10/1,Video Card Description,AMD Radeon RX 6800,0.0001,0.0019
+2026/10/1,Video Card Description,AMD Radeon RX 6800 XT,0.0002,0.0022
+2026/10/1,Video Card Description,AMD Radeon RX 7600,0.0006,0.005
+2026/10/1,Video Card Description,AMD Radeon RX 7700 XT,0.0001,0.0023
+2026/10/1,Video Card Description,AMD Radeon RX 7800 XT,0.0003,0.0059
+2026/10/1,Video Card Description,AMD Radeon RX 7900 XT,0.0002,0.0031
+2026/10/1,Video Card Description,AMD Radeon RX 7900 XTX,0.0002,0.0044
+2026/10/1,Video Card Description,AMD Radeon RX 9060 XT,0.001,0.0083
+2026/10/1,Video Card Description,AMD Radeon RX 9070,0.0001,0.002
+2026/10/1,Video Card Description,AMD Radeon RX 9070 XT,0.0014,0.0149
+2026/10/1,Video Card Description,AMD Radeon Vega 3 Graphics,0.0003,0.0018
+2026/10/1,Video Card Description,AMD Radeon Vega 8 Graphics,0.0004,0.0033
+2026/10/1,Video Card Description,AMD Radeon(TM) Graphics,0.0014,0.0095
+2026/10/1,Video Card Description,Apple M2,0.004,0.0214
+2026/10/1,Video Card Description,Intel Arc Graphics,0.0003,0.0027
+2026/10/1,Video Card Description,Intel HD Graphics 4600,0.0016,0.0016
+2026/10/1,Video Card Description,Intel HD Graphics 520,0.0002,0.002
+2026/10/1,Video Card Description,Intel HD Graphics 620,0.0003,0.002
+2026/10/1,Video Card Description,Intel Iris Xe Graphics,0.0023,0.0173
+2026/10/1,Video Card Description,Intel UHD Graphics,0.0011,0.0071
+2026/10/1,Video Card Description,Intel UHD Graphics 620,0.0007,0.0047
+2026/10/1,Video Card Description,Intel UHD Graphics 630,0.0003,0.0027
+2026/10/1,Video Card Description,Intel(R) Graphics,0.0011,0.0057
+2026/10/1,Video Card Description,Intel(R) UHD Graphics,0.0018,0.0119
+2026/10/1,Video Card Description,NVIDIA GeForce GT 1030,0.0001,0.0019
+2026/10/1,Video Card Description,NVIDIA GeForce GTX 1050,0.0006,0.0052
+2026/10/1,Video Card Description,NVIDIA GeForce GTX 1050 Ti,0.0009,0.0109
+2026/10/1,Video Card Description,NVIDIA GeForce GTX 1060,0.0009,0.0139
+2026/10/1,Video Card Description,NVIDIA GeForce GTX 1070,0.0006,0.0059
+2026/10/1,Video Card Description,NVIDIA GeForce GTX 1070 Ti,0.0002,0.0019
+2026/10/1,Video Card Description,NVIDIA GeForce GTX 1080,0.0004,0.0038
+2026/10/1,Video Card Description,NVIDIA GeForce GTX 1080 Ti,0.0003,0.003
+2026/10/1,Video Card Description,NVIDIA GeForce GTX 1650,0.0022,0.0232
+2026/10/1,Video Card Description,NVIDIA GeForce GTX 1650 SUPER,0.0001,0.0025
+2026/10/1,Video Card Description,NVIDIA GeForce GTX 1650 Ti,0.0003,0.0034
+2026/10/1,Video Card Description,NVIDIA GeForce GTX 1660,0.0003,0.0043
+2026/10/1,Video Card Description,NVIDIA GeForce GTX 1660 SUPER,0.0012,0.0133
+2026/10/1,Video Card Description,NVIDIA GeForce GTX 1660 Ti,0.0006,0.0082
+2026/10/1,Video Card Description,NVIDIA GeForce GTX 750 Ti,0.0016,0.0016
+2026/10/1,Video Card Description,NVIDIA GeForce GTX 960,0.0016,0.0016
+2026/10/1,Video Card Description,NVIDIA GeForce GTX 970,0.0002,0.0018
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 2050,0.0004,0.0045
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 2060,0.0006,0.0155
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 2060 SUPER,0.0005,0.0073
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 2070,0.0002,0.0041
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 2070 SUPER,0.0003,0.0064
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 2080,0.0001,0.0021
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 2080 SUPER,0.0002,0.0025
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 2080 Ti,0.0002,0.0022
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 3050,0.0029,0.0306
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 3050 6GB Laptop GPU,0.0009,0.0071
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 3050 Laptop GPU,0.0002,0.0034
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 3050 Ti Laptop GPU,0.0004,0.0058
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 3060,0.0008,0.0362
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 3060 Laptop GPU,0.0006,0.0165
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 3060 Ti,0.0002,0.0203
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 3070,-0.0001,0.019
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 3070 Laptop GPU,0.0002,0.004
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 3070 Ti,0.0001,0.0086
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 3070 Ti Laptop GPU,0,0.002
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 3080,0.0005,0.0132
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 3080 Ti,0.0004,0.0053
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 3090,0.0004,0.0036
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 4050 Laptop GPU,0.0015,0.0167
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 4060,-0.004,0.0332
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 4060 Laptop GPU,0.0005,0.034
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 4060 Ti,-0.0056,0.0217
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 4070,-0.0039,0.0163
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 4070 Laptop GPU,0.0004,0.0087
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 4070 SUPER,-0.0031,0.0135
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 4070 Ti,0,0.0085
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 4070 Ti SUPER,0.0001,0.007
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 4080,0.0004,0.0064
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 4080 Laptop GPU,0,0.0016
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 4080 SUPER,-0.0002,0.0059
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 4090,0.0003,0.0068
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 5050,0.0003,0.0025
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 5050 Laptop GPU,0.0008,0.0045
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 5060,-0.0123,0.0297
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 5060 Laptop GPU,0.0019,0.0252
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 5060 Ti,-0.0132,0.0255
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 5070,-0.023,0.0356
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 5070 Laptop GPU,0.0004,0.0065
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 5070 Ti,0.0002,0.0181
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 5070 Ti Laptop GPU,0.0001,0.004
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 5080,-0.0021,0.0168
+2026/10/1,Video Card Description,NVIDIA GeForce RTX 5090,0.0003,0.0041
+2026/10/1,Video Card Description,Other,0.0069,0.0951
+2026/10/1,Video Card Description,Steam Deck GPU,0.0014,0.0042
+2026/11/1,Free Hard Drive Space,1 TB to 2 TB,-0.0006,0.0914
+2026/11/1,Free Hard Drive Space,10 GB to  99 GB,0.0026,0.16219999999999998
+2026/11/1,Free Hard Drive Space,100 GB to 249 GB,0.0013,0.2401
+2026/11/1,Free Hard Drive Space,2 TB to 3 TB,-0.0004,0.0222
+2026/11/1,Free Hard Drive Space,250 GB to 499 GB,-0.0005,0.23190000000000002
+2026/11/1,Free Hard Drive Space,3 TB to 4 TB,-0.0004,0.015600000000000001
+2026/11/1,Free Hard Drive Space,500 GB to 749 GB,0.0007,0.11359999999999999
+2026/11/1,Free Hard Drive Space,750 GB to 999 GB,-0.0009,0.0869
+2026/11/1,Free Hard Drive Space,Above 4 TB,-0.0025,0.0265
+2026/11/1,Free Hard Drive Space,Less than 10 GB,0.0005,0.0094
+2026/11/1,Free Hard Drive Space,Unspecified,0,0
+2026/11/1,Intel CPU Speeds,1.4 Ghz to 1.49 Ghz,0,0.0014
+2026/11/1,Intel CPU Speeds,1.5 Ghz to 1.69 Ghz,-0.0001,0.0017
+2026/11/1,Intel CPU Speeds,1.7 Ghz to 1.99 Ghz,-0.0002,0.0098
+2026/11/1,Intel CPU Speeds,2.0 Ghz to 2.29 Ghz,-0.0008,0.0277
+2026/11/1,Intel CPU Speeds,2.3 Ghz to 2.69 Ghz,-0.0022,0.1935
+2026/11/1,Intel CPU Speeds,2.7 Ghz to 2.99 Ghz,-0.0005,0.079
+2026/11/1,Intel CPU Speeds,3.0 Ghz to 3.29 Ghz,0,0.0501
+2026/11/1,Intel CPU Speeds,3.3 Ghz to 3.69 Ghz,-0.0005,0.1142
+2026/11/1,Intel CPU Speeds,3.7 Ghz and above,0.0008,0.0277
+2026/11/1,Intel CPU Speeds,Below 1.4 Ghz,-0.0002,0.0076
+2026/11/1,Intel CPU Speeds,Unspecified,0,0
+2026/11/1,Language,Arabic,0,0
+2026/11/1,Language,Bulgarian,0,0.0005
+2026/11/1,Language,Czech,0.0001,0.0059
+2026/11/1,Language,Danish,0,0.0022
+2026/11/1,Language,Dutch,-0.0001,0.0026
+2026/11/1,Language,English,0.0046,0.395
+2026/11/1,Language,Finnish,0,0.0015
+2026/11/1,Language,French,0.0003,0.024399999999999998
+2026/11/1,Language,German,0,0.028900000000000002
+2026/11/1,Language,Greek,0.0001,0.0007
+2026/11/1,Language,Hungarian,-0.0001,0.0038
+2026/11/1,Language,Indonesian,0.0001,0.0017
+2026/11/1,Language,Italian,0.0002,0.0066
+2026/11/1,Language,Japanese,-0.002,0.0227
+2026/11/1,Language,Korean,-0.0006,0.013000000000000001
+2026/11/1,Language,Malay,0,0
+2026/11/1,Language,Norwegian,0,0.0012
+2026/11/1,Language,Polish,0.0005,0.0178
+2026/11/1,Language,Portuguese - Portugal,0.0001,0.0037
+2026/11/1,Language,Portuguese-Brazil,-0.0012,0.0434
+2026/11/1,Language,Romanian,0,0.0013
+2026/11/1,Language,Russian,0.0008,0.10220000000000001
+2026/11/1,Language,Simplified Chinese,-0.0008,0.21899999999999997
+2026/11/1,Language,Spanish - Latin America,-0.0003,0.0086
+2026/11/1,Language,Spanish - Spain,-0.0015,0.046799999999999994
+2026/11/1,Language,Swedish,0,0.0027
+2026/11/1,Language,Thai,0.0002,0.0085
+2026/11/1,Language,Traditional Chinese,-0.0003,0.0127
+2026/11/1,Language,Turkish,-0.0007,0.0128
+2026/11/1,Language,Ukrainian,0.0004,0.0077
+2026/11/1,Language,Vietnamese,0.0001,0.0021
+2026/11/1,Multi-Monitor Desktop Resolution,1920 x 2160,0.0002,0.015
+2026/11/1,Multi-Monitor Desktop Resolution,2560 x 2520,0,0.0116
+2026/11/1,Multi-Monitor Desktop Resolution,3000 x 1920,-0.0016,0.0574
+2026/11/1,Multi-Monitor Desktop Resolution,3200 x 1080,0.0002,0.013999999999999999
+2026/11/1,Multi-Monitor Desktop Resolution,3280 x 1080,-0.0006,0.0092
+2026/11/1,Multi-Monitor Desktop Resolution,3286 x 1080,0,0.0204
+2026/11/1,Multi-Monitor Desktop Resolution,3360 x 1080,0.0002,0.01
+2026/11/1,Multi-Monitor Desktop Resolution,3440 x 2520,0.0002,0.0064
+2026/11/1,Multi-Monitor Desktop Resolution,3440 x 2880,-0.0002,0.0046
+2026/11/1,Multi-Monitor Desktop Resolution,3520 x 1080,-0.0006,0.0128
+2026/11/1,Multi-Monitor Desktop Resolution,3600 x 1080,0,0.0078
+2026/11/1,Multi-Monitor Desktop Resolution,3640 x 1920,0,0.0482
+2026/11/1,Multi-Monitor Desktop Resolution,3840 x 1080,-0.0006,0.46740000000000004
+2026/11/1,Multi-Monitor Desktop Resolution,3840 x 1081,0.0002,0.0104
+2026/11/1,Multi-Monitor Desktop Resolution,3840 x 1082,0,0.0056
+2026/11/1,Multi-Monitor Desktop Resolution,3840 x 1083,-0.0002,0.009
+2026/11/1,Multi-Monitor Desktop Resolution,3840 x 1084,0.0002,0.0068
+2026/11/1,Multi-Monitor Desktop Resolution,3840 x 1085,-0.0002,0.0058
+2026/11/1,Multi-Monitor Desktop Resolution,3840 x 1086,0,0.005
+2026/11/1,Multi-Monitor Desktop Resolution,3840 x 1200,0.001,0.019799999999999998
+2026/11/1,Multi-Monitor Desktop Resolution,3840 x 2160,-0.0006,0.0094
+2026/11/1,Multi-Monitor Desktop Resolution,4000 x 2560,0.0008,0.0196
+2026/11/1,Multi-Monitor Desktop Resolution,4480 x 1080,0,0.011399999999999999
+2026/11/1,Multi-Monitor Desktop Resolution,4480 x 1440,0.001,0.2824
+2026/11/1,Multi-Monitor Desktop Resolution,4480 x 1445,0,0.005
+2026/11/1,Multi-Monitor Desktop Resolution,4480 x 1600,0.0014,0.013999999999999999
+2026/11/1,Multi-Monitor Desktop Resolution,4520 x 1920,-0.0002,0.0092
+2026/11/1,Multi-Monitor Desktop Resolution,4880 x 2560,0.0002,0.0054
+2026/11/1,Multi-Monitor Desktop Resolution,4920 x 1920,-0.0004,0.0076
+2026/11/1,Multi-Monitor Desktop Resolution,4920 x 2160,0.0002,0.0064
+2026/11/1,Multi-Monitor Desktop Resolution,5120 x 1440,0.0022,0.1104
+2026/11/1,Multi-Monitor Desktop Resolution,5120 x 1600,0.0006,0.01
+2026/11/1,Multi-Monitor Desktop Resolution,5120 x 2880,-0.0002,0.0064
+2026/11/1,Multi-Monitor Desktop Resolution,5280 x 2560,0.0002,0.0056
+2026/11/1,Multi-Monitor Desktop Resolution,5360 x 1440,-0.0012,0.0342
+2026/11/1,Multi-Monitor Desktop Resolution,5560 x 1920,0,0.0066
+2026/11/1,Multi-Monitor Desktop Resolution,5760 x 1080,-0.0002,0.0232
+2026/11/1,Multi-Monitor Desktop Resolution,5760 x 2160,-0.0004,0.047
+2026/11/1,Multi-Monitor Desktop Resolution,6000 x 1440,0,0.016
+2026/11/1,Multi-Monitor Desktop Resolution,6400 x 1440,-0.0002,0.017
+2026/11/1,Multi-Monitor Desktop Resolution,6400 x 2160,-0.0002,0.0362
+2026/11/1,Multi-Monitor Desktop Resolution,7040 x 1440,0.0004,0.0066
+2026/11/1,Multi-Monitor Desktop Resolution,7280 x 2160,0.0002,0.0048
+2026/11/1,Multi-Monitor Desktop Resolution,7680 x 1440,-0.0002,0.008
+2026/11/1,Multi-Monitor Desktop Resolution,7680 x 2160,-0.0004,0.026600000000000002
+2026/11/1,Multi-Monitor Desktop Resolution,Other,-0.0014,0.5236
+2026/11/1,OS Version,Arch Linux 64 bit,-0.0004,0.0031
+2026/11/1,OS Version,Bazzite 64 bit,0.0005,0.0032
+2026/11/1,OS Version,CachyOS 64 bit,0.0002,0.0067
+2026/11/1,OS Version,Debian GNU/Linux 13 (trixie) 64 bit,0.0002,0.0009
+2026/11/1,OS Version,Fedora Linux 44 (KDE Plasma Desktop Edition) 64 bit,0,0.0011
+2026/11/1,OS Version,Fedora Linux 44 (Workstation Edition) 64 bit,-0.0001,0.0006
+2026/11/1,OS Version,Freedesktop SDK 26.08 (Flatpak runtime) 64 bit,-0.0004,0.0012
+2026/11/1,OS Version,Linux Mint 22.3 64 bit,0.0001,0.0034
+2026/11/1,OS Version,MacOS 26.5.1 64 bit,-0.0002,0.0007
+2026/11/1,OS Version,MacOS 26.5.2 64 bit,-0.0003,0.0009
+2026/11/1,OS Version,MacOS 26.6.0 64 bit,0,0.0006
+2026/11/1,OS Version,MacOS 26.6.2 64 bit,-0.0014,0.0042
+2026/11/1,OS Version,MacOS 27.0.0 64 bit,-0.0009,0.0006
+2026/11/1,OS Version,MacOS 27.0.1 64 bit,-0.0017,0.003
+2026/11/1,OS Version,MacOS 27.2.0 64 bit,0.0018,0.0024
+2026/11/1,OS Version,MacOS 27.2.1 64 bit,0.0019,0.0019
+2026/11/1,OS Version,Nobara Linux 44 (KDE Plasma Desktop Edition) 64 bit,0.0001,0.0007
+2026/11/1,OS Version,Pop!_OS 24.04 LTS 64 bit,0,0.0005
+2026/11/1,OS Version,SteamOS 64 bit,0.0059,0.0091
+2026/11/1,OS Version,Ubuntu 24.04.5 LTS 64 bit,0,0.0006
+2026/11/1,OS Version,Ubuntu 26.04.1 LTS 64 bit,0.0003,0.0017
+2026/11/1,OS Version,Ubuntu Core 24 64 bit,-0.0003,0.0009
+2026/11/1,OS Version,Windows 10 64 bit,-0.0083,0.2028
+2026/11/1,OS Version,Windows 11 64 bit,0.0066,0.7317
+2026/11/1,OS Version,Windows 7 64 bit,-0.0001,0.0005
+2026/11/1,Other Settings,AES,0.0008,0.972
+2026/11/1,Other Settings,AVX,0.0011,0.9711
+2026/11/1,Other Settings,AVX2,0.0015,0.9531999999999999
+2026/11/1,Other Settings,AVX512CD,0.0031,0.2459
+2026/11/1,Other Settings,AVX512ER,0,0
+2026/11/1,Other Settings,AVX512F,0.0031,0.2459
+2026/11/1,Other Settings,AVX512PF,0,0
+2026/11/1,Other Settings,AVX512VNNI,0.0031,0.2462
+2026/11/1,Other Settings,BMI1,0.0015,0.9554
+2026/11/1,Other Settings,BMI2,0.0016,0.9528
+2026/11/1,Other Settings,CMPXCHG16B,0.0006,0.9795999999999999
+2026/11/1,Other Settings,F16C,0.0013,0.9654
+2026/11/1,Other Settings,FCMOV,-0.0116,0.032799999999999996
+2026/11/1,Other Settings,FMA,0.0015,0.9551000000000001
+2026/11/1,Other Settings,HyperThreading,0.0009,0.8769
+2026/11/1,Other Settings,LAHF / SAHF,0.0006,0.9795999999999999
+2026/11/1,Other Settings,NTFS,-0.0014,0.9348000000000001
+2026/11/1,Other Settings,PrefetchW,0,0
+2026/11/1,Other Settings,SHA,0.0047,0.799
+2026/11/1,Other Settings,SSE2,0.0006,0.9795999999999999
+2026/11/1,Other Settings,SSE3,0.0006,0.9795999999999999
+2026/11/1,Other Settings,SSE4.1,0.0006,0.9787
+2026/11/1,Other Settings,SSE4.2,0.0006,0.9784
+2026/11/1,Other Settings,SSE4a,0.0044,0.46509999999999996
+2026/11/1,Other Settings,SSSE3,0.0006,0.9790000000000001
+2026/11/1,Physical CPUs,1 cpu,0,0.0002
+2026/11/1,Physical CPUs,10 cpus,-0.0001,0.0747
+2026/11/1,Physical CPUs,11 cpus,0,0.0004
+2026/11/1,Physical CPUs,112 cpus,0,0
+2026/11/1,Physical CPUs,12 cpus,-0.0001,0.0496
+2026/11/1,Physical CPUs,128 cpus,0,0
+2026/11/1,Physical CPUs,13 cpus,0,0
+2026/11/1,Physical CPUs,14 cpus,0.0004,0.0478
+2026/11/1,Physical CPUs,15 cpus,0,0.0004
+2026/11/1,Physical CPUs,16 cpus,0.0006,0.0592
+2026/11/1,Physical CPUs,17 cpus,0,0
+2026/11/1,Physical CPUs,18 cpus,0.0001,0.0031
+2026/11/1,Physical CPUs,19 cpus,0,0
+2026/11/1,Physical CPUs,192 cpus,0,0
+2026/11/1,Physical CPUs,2 cpus,-0.0013,0.0271
+2026/11/1,Physical CPUs,20 cpus,0.0005,0.022099999999999998
+2026/11/1,Physical CPUs,21 cpus,0,0
+2026/11/1,Physical CPUs,22 cpus,0,0.0001
+2026/11/1,Physical CPUs,23 cpus,0,0
+2026/11/1,Physical CPUs,24 cpus,0.0006,0.0297
+2026/11/1,Physical CPUs,26 cpus,0,0
+2026/11/1,Physical CPUs,28 cpus,0,0.0001
+2026/11/1,Physical CPUs,3 cpus,0,0.0008
+2026/11/1,Physical CPUs,30 cpus,0,0
+2026/11/1,Physical CPUs,32 cpus,0,0.0001
+2026/11/1,Physical CPUs,34 cpus,0,0
+2026/11/1,Physical CPUs,36 cpus,-0.0001,0
+2026/11/1,Physical CPUs,4 cpus,-0.0022,0.12140000000000001
+2026/11/1,Physical CPUs,40 cpus,0,0
+2026/11/1,Physical CPUs,44 cpus,0,0
+2026/11/1,Physical CPUs,48 cpus,0,0
+2026/11/1,Physical CPUs,5 cpus,-0.0002,0.0016
+2026/11/1,Physical CPUs,50 cpus,0,0
+2026/11/1,Physical CPUs,52 cpus,0,0
+2026/11/1,Physical CPUs,56 cpus,0,0
+2026/11/1,Physical CPUs,6 cpus,-0.0016,0.2713
+2026/11/1,Physical CPUs,64 cpus,0,0
+2026/11/1,Physical CPUs,7 cpus,0,0.0001
+2026/11/1,Physical CPUs,8 cpus,0.0032,0.29
+2026/11/1,Physical CPUs,86 cpus,0,0
+2026/11/1,Physical CPUs,9 cpus,0,0
+2026/11/1,Physical CPUs,96 cpus,0,0
+2026/11/1,Physical CPUs,Unspecified,0,0
+2026/11/1,Primary Display Resolution,1280 x 720,-0.0003,0.0022
+2026/11/1,Primary Display Resolution,1280 x 800,-0.0003,0.0028
+2026/11/1,Primary Display Resolution,1360 x 768,-0.0001,0.004
+2026/11/1,Primary Display Resolution,1366 x 768,-0.001,0.0215
+2026/11/1,Primary Display Resolution,1440 x 900,-0.0004,0.0068
+2026/11/1,Primary Display Resolution,1470 x 956,-0.0001,0.0048
+2026/11/1,Primary Display Resolution,1512 x 982,-0.0001,0.0034
+2026/11/1,Primary Display Resolution,1600 x 900,-0.0001,0.0065
+2026/11/1,Primary Display Resolution,1680 x 1050,-0.0001,0.0039
+2026/11/1,Primary Display Resolution,1920 x 1080,-0.0031,0.49920000000000003
+2026/11/1,Primary Display Resolution,1920 x 1200,0.0008,0.0305
+2026/11/1,Primary Display Resolution,2560 x 1080,-0.0001,0.0067
+2026/11/1,Primary Display Resolution,2560 x 1440,0.0043,0.2225
+2026/11/1,Primary Display Resolution,2560 x 1600,-0.0009,0.0537
+2026/11/1,Primary Display Resolution,2880 x 1800,0,0.0054
+2026/11/1,Primary Display Resolution,3440 x 1440,0.0004,0.0327
+2026/11/1,Primary Display Resolution,3840 x 2160,0.0006,0.051100000000000007
+2026/11/1,Primary Display Resolution,5120 x 1440,0,0.0042
+2026/11/1,Primary Display Resolution,800 x 1280,0.0004,0.0052
+2026/11/1,Primary Display Resolution,Other,-0.0001,0.0329
+2026/11/1,System RAM,12 GB,-0.0005,0.024
+2026/11/1,System RAM,16 GB,-0.0003,0.4139
+2026/11/1,System RAM,24 GB,0.0004,0.0235
+2026/11/1,System RAM,28 GB,-0.0001,0.0052
+2026/11/1,System RAM,32 GB,0.0032,0.3738
+2026/11/1,System RAM,4 GB,-0.0006,0.0129
+2026/11/1,System RAM,48 GB,-0.0001,0.0118
+2026/11/1,System RAM,60 GB,0.0002,0.0101
+2026/11/1,System RAM,64 GB,0.0004,0.0398
+2026/11/1,System RAM,8 GB,-0.0026,0.0726
+2026/11/1,System RAM,Less than 4 GB,0,0.0002
+2026/11/1,System RAM,More than 64 GB,0.0001,0.0061
+2026/11/1,System RAM,Other,-0.0002,0.0062
+2026/11/1,Total Hard Drive Space,10 GB to  99 GB,-0.0001,0.0017
+2026/11/1,Total Hard Drive Space,100 GB to 249 GB,-0.0018,0.0536
+2026/11/1,Total Hard Drive Space,250 GB to 499 GB,-0.0007,0.1809
+2026/11/1,Total Hard Drive Space,500 GB to 749 GB,0.0001,0.0241
+2026/11/1,Total Hard Drive Space,750 GB to 999 GB,0.0009,0.2516
+2026/11/1,Total Hard Drive Space,Above 1 TB,0.0016,0.4878
+2026/11/1,Total Hard Drive Space,Less than 10 GB,0,0
+2026/11/1,Total Hard Drive Space,Unspecified,-0.0001,0.0001
+2026/11/1,VR Headsets,Bigscreen Beyond,-0.0009,0.012199999999999999
+2026/11/1,VR Headsets,HTC VIVE Focus Vision,-0.0002,0.003
+2026/11/1,VR Headsets,HTC VIVE XR Elite,0.0001,0.0017
+2026/11/1,VR Headsets,HTC Vive,0.0001,0.020099999999999996
+2026/11/1,VR Headsets,HTC Vive Cosmos,-0.0001,0.0016
+2026/11/1,VR Headsets,HTC Vive Pro,-0.0004,0.0065
+2026/11/1,VR Headsets,HTC Vive Pro 2,0,0.0049
+2026/11/1,VR Headsets,Meta Quest 3,-0.0146,0.258
+2026/11/1,VR Headsets,Meta Quest 3S,0,0.1104
+2026/11/1,VR Headsets,Meta Quest Pro,-0.0005,0.015300000000000001
+2026/11/1,VR Headsets,Oculus Quest,-0.0004,0.004
+2026/11/1,VR Headsets,Oculus Quest 2,-0.0169,0.2054
+2026/11/1,VR Headsets,Oculus Rift,-0.0001,0.0166
+2026/11/1,VR Headsets,Oculus Rift S,-0.0016,0.031
+2026/11/1,VR Headsets,Other,0.015700000000000002,0.0262
+2026/11/1,VR Headsets,Pico 4,-0.007,0.038
+2026/11/1,VR Headsets,Pico Neo 2,0,0.0001
+2026/11/1,VR Headsets,Pico Neo 3,-0.0014,0.0051
+2026/11/1,VR Headsets,Pimax HMD,-0.0012,0.0088
+2026/11/1,VR Headsets,Riftcat Vridge,0,0.001
+2026/11/1,VR Headsets,Sony PS VR2,-0.0013,0.022799999999999997
+2026/11/1,VR Headsets,Sony PlayStation VR,0.0001,0.0003
+2026/11/1,VR Headsets,Steam users with VR Headsets,-0.0017,0.0158
+2026/11/1,VR Headsets,Valve Index HMD,-0.0018,0.0972
+2026/11/1,VR Headsets,Valve Steam Frame,0.0327,0.0876
+2026/11/1,VR Headsets,Varjo Aero,0,0.0005
+2026/11/1,VR Headsets,Windows Mixed Reality,-0.0004,0.0182
+2026/11/1,VR Headsets,iVRy,0.0003,0.0036
+2026/11/1,VRAM,1 GB,-0.0082,0.0064
+2026/11/1,VRAM,10 GB,0,0.0184
+2026/11/1,VRAM,11 GB,-0.0022,0.0072
+2026/11/1,VRAM,12 GB,0.079,0.20809999999999998
+2026/11/1,VRAM,128 MB,0.0181,0.0181
+2026/11/1,VRAM,16 GB,-0.0928,0.1707
+2026/11/1,VRAM,2 GB,-0.0107,0.0271
+2026/11/1,VRAM,20 GB,-0.0078,0.005
+2026/11/1,VRAM,24 GB,-0.0308,0.0232
+2026/11/1,VRAM,3 GB,-0.0057,0.0073
+2026/11/1,VRAM,4 GB,0.0008,0.0562
+2026/11/1,VRAM,512 MB,-0.0152,0.0129
+2026/11/1,VRAM,6 GB,0.0191,0.0711
+2026/11/1,VRAM,8 GB,0.0809,0.35009999999999997
+2026/11/1,VRAM,Other,0.0045,0.0183
+2026/11/1,Video Card Description,AMD AMD Custom GPU 0405,0,0.0036
+2026/11/1,Video Card Description,AMD Radeon (TM) Graphics,0,0.0048
+2026/11/1,Video Card Description,AMD Radeon 610M,0.0004,0.0044
+2026/11/1,Video Card Description,AMD Radeon 780M Graphics,0.0001,0.004
+2026/11/1,Video Card Description,AMD Radeon Graphics,-0.0005,0.0159
+2026/11/1,Video Card Description,AMD Radeon RX 550,-0.0001,0.0019
+2026/11/1,Video Card Description,AMD Radeon RX 570,0,0.0033
+2026/11/1,Video Card Description,AMD Radeon RX 5700 XT,-0.0001,0.0055
+2026/11/1,Video Card Description,AMD Radeon RX 580,0,0.0053
+2026/11/1,Video Card Description,AMD Radeon RX 580 2048SP,0,0.0056
+2026/11/1,Video Card Description,AMD Radeon RX 6500 XT,0,0.0017
+2026/11/1,Video Card Description,AMD Radeon RX 6600,-0.0001,0.0078
+2026/11/1,Video Card Description,AMD Radeon RX 6600 XT,0.0001,0.0032
+2026/11/1,Video Card Description,AMD Radeon RX 6650 XT,0,0.0024
+2026/11/1,Video Card Description,AMD Radeon RX 6700 XT,0.0001,0.0052
+2026/11/1,Video Card Description,AMD Radeon RX 6750 XT,0,0.003
+2026/11/1,Video Card Description,AMD Radeon RX 6800,0.0001,0.002
+2026/11/1,Video Card Description,AMD Radeon RX 6800 XT,0,0.0022
+2026/11/1,Video Card Description,AMD Radeon RX 6900 XT,0.0015,0.0015
+2026/11/1,Video Card Description,AMD Radeon RX 7600,0,0.005
+2026/11/1,Video Card Description,AMD Radeon RX 7700 XT,0,0.0023
+2026/11/1,Video Card Description,AMD Radeon RX 7800 XT,0,0.0059
+2026/11/1,Video Card Description,AMD Radeon RX 7900 XT,0,0.0031
+2026/11/1,Video Card Description,AMD Radeon RX 7900 XTX,0.0001,0.0045
+2026/11/1,Video Card Description,AMD Radeon RX 9060 XT,0.0004,0.0087
+2026/11/1,Video Card Description,AMD Radeon RX 9070,0.0002,0.0022
+2026/11/1,Video Card Description,AMD Radeon RX 9070 XT,0.0008,0.015700000000000002
+2026/11/1,Video Card Description,AMD Radeon Vega 3 Graphics,-0.0001,0.0017
+2026/11/1,Video Card Description,AMD Radeon Vega 8 Graphics,-0.0001,0.0032
+2026/11/1,Video Card Description,AMD Radeon(TM) Graphics,0,0.0095
+2026/11/1,Video Card Description,Apple M2,-0.0009,0.020499999999999997
+2026/11/1,Video Card Description,Intel Arc Graphics,0,0.0027
+2026/11/1,Video Card Description,Intel HD Graphics 4600,0,0.0016
+2026/11/1,Video Card Description,Intel HD Graphics 520,0,0.002
+2026/11/1,Video Card Description,Intel HD Graphics 620,-0.0001,0.0019
+2026/11/1,Video Card Description,Intel Iris Xe Graphics,-0.0001,0.0172
+2026/11/1,Video Card Description,Intel UHD Graphics,-0.0002,0.0069
+2026/11/1,Video Card Description,Intel UHD Graphics 620,-0.0001,0.0046
+2026/11/1,Video Card Description,Intel UHD Graphics 630,-0.0001,0.0026
+2026/11/1,Video Card Description,Intel(R) Graphics,0.0002,0.0059
+2026/11/1,Video Card Description,Intel(R) UHD Graphics,-0.0002,0.011699999999999999
+2026/11/1,Video Card Description,NVIDIA GeForce GT 1030,0,0.0019
+2026/11/1,Video Card Description,NVIDIA GeForce GTX 1050,-0.0003,0.0049
+2026/11/1,Video Card Description,NVIDIA GeForce GTX 1050 Ti,-0.0002,0.010700000000000001
+2026/11/1,Video Card Description,NVIDIA GeForce GTX 1060,-0.0002,0.0137
+2026/11/1,Video Card Description,NVIDIA GeForce GTX 1070,0,0.0059
+2026/11/1,Video Card Description,NVIDIA GeForce GTX 1070 Ti,0,0.0019
+2026/11/1,Video Card Description,NVIDIA GeForce GTX 1080,0,0.0038
+2026/11/1,Video Card Description,NVIDIA GeForce GTX 1080 Ti,0,0.003
+2026/11/1,Video Card Description,NVIDIA GeForce GTX 1650,-0.0003,0.0229
+2026/11/1,Video Card Description,NVIDIA GeForce GTX 1650 SUPER,0.0001,0.0026
+2026/11/1,Video Card Description,NVIDIA GeForce GTX 1650 Ti,0,0.0034
+2026/11/1,Video Card Description,NVIDIA GeForce GTX 1660,0,0.0043
+2026/11/1,Video Card Description,NVIDIA GeForce GTX 1660 SUPER,-0.0004,0.0129
+2026/11/1,Video Card Description,NVIDIA GeForce GTX 1660 Ti,0,0.0082
+2026/11/1,Video Card Description,NVIDIA GeForce GTX 750 Ti,0,0.0016
+2026/11/1,Video Card Description,NVIDIA GeForce GTX 960,0,0.0016
+2026/11/1,Video Card Description,NVIDIA GeForce GTX 970,-0.0001,0.0017
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 2050,0.0001,0.0046
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 2060,-0.0003,0.0152
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 2060 SUPER,-0.0003,0.007
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 2070,0,0.0041
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 2070 SUPER,0.0001,0.0065
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 2080,-0.0001,0.002
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 2080 SUPER,-0.0001,0.0024
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 2080 Ti,-0.0001,0.0021
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 3050,0.0001,0.030699999999999998
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 3050 6GB Laptop GPU,0.0002,0.0073
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 3050 Laptop GPU,0,0.0034
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 3050 Ti Laptop GPU,0,0.0058
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 3060,-0.0005,0.035699999999999996
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 3060 Laptop GPU,0.0001,0.0166
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 3060 Ti,-0.0003,0.02
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 3070,-0.0002,0.018799999999999997
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 3070 Laptop GPU,0,0.004
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 3070 Ti,0,0.0086
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 3070 Ti Laptop GPU,0.0001,0.0021
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 3080,0,0.0132
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 3080 Ti,0,0.0053
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 3090,-0.0001,0.0035
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 4050 Laptop GPU,0.0004,0.0171
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 4060,-0.0007,0.0325
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 4060 Laptop GPU,0.0001,0.0341
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 4060 Ti,-0.0008,0.0209
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 4070,-0.0003,0.016
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 4070 Laptop GPU,0.0002,0.0089
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 4070 SUPER,-0.0001,0.0134
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 4070 Ti,-0.0001,0.0084
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 4070 Ti SUPER,0,0.007
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 4080,0,0.0064
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 4080 Laptop GPU,0.0001,0.0017
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 4080 SUPER,0,0.0059
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 4090,0,0.0068
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 5050,0.0001,0.0026
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 5050 Laptop GPU,0.0004,0.0049
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 5060,0.0004,0.0301
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 5060 Laptop GPU,0.0001,0.0253
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 5060 Ti,0.0003,0.0258
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 5070,0.0012,0.0368
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 5070 Laptop GPU,0.0006,0.0071
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 5070 Ti,0.0004,0.018500000000000003
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 5070 Ti Laptop GPU,0.0002,0.0042
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 5080,0.0006,0.0174
+2026/11/1,Video Card Description,NVIDIA GeForce RTX 5090,0,0.0041
+2026/11/1,Video Card Description,Other,-0.0017,0.0934
+2026/11/1,Video Card Description,Steam Deck GPU,0.0001,0.0043
