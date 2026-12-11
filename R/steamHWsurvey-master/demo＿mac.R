@@ -83,9 +83,9 @@ event_dict <- list(
     line_type = c("normal", "normal", "alert", "normal")
   ),
   "Language" = data.frame(
-    date = as.Date(c("2017-03-23", "2017-10-01", "2018-02-16", "2021-02-09", "2021-08-01", "2022-10-01", "2023-10-01", "2024-10-01", "2025-02-01")),
-    label = c("PUBG 發售\n(引爆簡中網咖狂熱)", "中國國慶日\n(十一長假突波)", "中國農曆新年\n(春節連假突波)", "蒸汽平台上線\n(政策隔離與盤整)", "永劫無間上市\n防沉迷法規發布", "中國國慶日\n(十一長假突波)", "中國國慶日\n(十一長假突波)", "中國國慶日\n(十一長假突波)", "中國農曆新年\n(春節連假突波)"),
-    line_type = c("normal", "none", "none", "normal", "normal", "none", "none", "none", "none")
+    date = as.Date(c("2017-03-23", "2017-10-01", "2018-02-16", "2021-02-09", "2021-08-01", "2022-10-01", "2023-10-01", "2024-10-01", "2025-02-01", "2026-09-01")),
+    label = c("PUBG 發售\n(引爆簡中網咖狂熱)", "中國國慶日\n(十一長假突波)", "中國農曆新年\n(春節連假突波)", "蒸汽平台上線\n(政策隔離與盤整)", "永劫無間上市\n防沉迷法規發布", "中國國慶日\n(十一長假突波)", "中國國慶日\n(十一長假突波)", "中國國慶日\n(十一長假突波)", "中國農曆新年\n(春節連假突波)","中國網咖批量更新硬體\n(Steam抽樣異常)"),
+    line_type = c("normal", "none", "none", "normal", "normal", "none", "none", "none", "none", "none")
   ),
   "Total Hard Drive Space" = data.frame(
     date = as.Date(c("2013-11-15", "2019-10-25", "2020-11-12")),
@@ -160,7 +160,7 @@ generate_category_plots <- function(dataset, target_category, top_n = 10) {
       } else {
         case_when(
           date >= as.Date("2017-08-01") & date <= as.Date("2018-05-01") ~ NA_real_,
-          date %in% as.Date(c("2020-12-01", "2022-10-01", "2023-03-01", "2023-10-01", "2024-05-01", "2024-10-01", "2025-02-01", "2026-02-01")) ~ NA_real_,
+          date %in% as.Date(c("2020-12-01", "2022-10-01", "2023-03-01", "2023-10-01", "2024-05-01", "2024-10-01", "2025-02-01", "2026-02-01",  "2026-09-01")) ~ NA_real_,
           TRUE ~ percentage
         )
       },
@@ -199,7 +199,7 @@ generate_category_plots <- function(dataset, target_category, top_n = 10) {
   
   if (target_category == "Language") {
     anomaly_data <- plot_data %>% 
-      filter(name == "Simplified Chinese" & date %in% as.Date(c("2017-10-01", "2018-02-01", "2021-08-01", "2022-10-01", "2023-10-01", "2024-10-01", "2025-02-01")))
+      filter(name == "Simplified Chinese" & date %in% as.Date(c("2017-10-01", "2018-02-01", "2021-08-01", "2022-10-01", "2023-10-01", "2024-10-01", "2025-02-01", "2026-09-01")))
     p_trend <- p_trend +
       geom_vline(data = anomaly_data, aes(xintercept = date), color = ui_config$color_alert, linetype = "dotted", linewidth = 0.6, alpha = 0.5) +
       geom_point(data = anomaly_data, aes(x = date, y = percentage), color = ui_config$color_alert, size = 3, shape = 21, fill = "white", stroke = 1.5)
@@ -276,9 +276,14 @@ walk(names(all_plots), ~ {
   }
 })
 export_steam_charts(plot_list = all_plots)
+<<<<<<< Updated upstream
 # 1. 篩選出 RTX 40 與 50 系列獨立顯卡資料
 # 原因：避開歷史神卡的市佔率排擠效應，專門觀察近代兩代顯卡的交替走勢
 df_rtx_40_50 <- df_cleaned %>%
+=======
+# 1. 篩選出 RTX 40 與 50 系列獨立顯卡資料，並執行與主程式一致的異常清洗與線性內插
+df_rtx_40_50 <- df_shs %>%
+>>>>>>> Stashed changes
   filter(
     category == "Video Card Description",
     # 鎖定 RTX 40 或 50 開頭的型號，且排除筆電版 (Laptop) 以維持桌面市場純粹性
@@ -286,6 +291,7 @@ df_rtx_40_50 <- df_cleaned %>%
     !str_detect(name, "Laptop"),
     # 限制時間軸從 2022 年底（40系剛發售前夕）開始，讓圖表比例更聚焦
     date >= as.Date("2022-10-01")
+<<<<<<< Updated upstream
   )
 
 # 2. 繪製 RTX 40 / 50 系列專屬趨勢圖
@@ -300,13 +306,54 @@ p_rtx_modern <- ggplot(df_rtx_40_50, aes(x = date, y = percentage_clean, color =
     "text", x = as.Date("2026-09-01"), y = max(df_rtx_40_50$percentage_clean, na.rm = TRUE) * 0.95,
     label = "2026-09 抽樣突波\n(已執行線性內插清洗)", color = "#d73027", 
     hjust = 1.05, size = 3.5, fontface = "bold", family = ui_config$font_family
+=======
+  ) %>%
+  group_by(name) %>%
+  arrange(date, .by_group = TRUE) %>%
+  mutate(
+    # 遮罩異常月份（與 generate_category_plots 維持完全一致的黑名單日期）
+    clean_percentage = case_when(
+      date %in% as.Date(c("2020-12-01", "2022-10-01", "2023-03-01", "2023-10-01", 
+                          "2024-05-01", "2024-10-01", "2025-02-01", "2026-02-01", 
+                          "2026-09-01")) ~ NA_real_,
+      TRUE ~ percentage
+    ),
+    # 執行線性內插填補遺失值（確保至少有2個有效點才執行，避免新卡剛出時報錯）
+    smoothed_percentage = if (sum(!is.na(clean_percentage)) >= 2) na.approx(clean_percentage, na.rm = FALSE) else clean_percentage
+  ) %>%
+  ungroup()
+
+# 計算 Y 軸最大值與標籤偏移量（對齊主程式視覺比例）
+y_max_rtx <- max(df_rtx_40_50$smoothed_percentage, na.rm = TRUE)
+nudge_rtx <- y_max_rtx * ui_config$nudge_ratio
+
+# 2. 繪製 RTX 40 / 50 系列專屬趨勢圖
+p_rtx_modern <- df_rtx_40_50 %>%
+  drop_na(smoothed_percentage) %>%
+  ggplot(aes(x = date, y = smoothed_percentage, color = name, group = name)) +
+  geom_line(linewidth = 1.2, alpha = 0.9) +
+  geom_point(size = 1.5, alpha = 0.7) +
+  
+  # 標示 2026-09-01 異常清洗點（呼應報告中的網咖重複抽樣論述）
+  geom_vline(xintercept = as.Date("2026-09-01"), linetype = "dashed", color = ui_config$color_alert, linewidth = 0.8) +
+  annotate(
+    "text", x = as.Date("2026-09-01"), y = y_max_rtx * 0.95,
+    label = "2026-09 抽樣突波\n(已執行線性內插清洗)", color = ui_config$color_alert, 
+    hjust = 1.05, size = ui_config$label_size, fontface = "bold", family = ui_config$font_family
+>>>>>>> Stashed changes
   ) +
   
   # 格式化 X 軸（每半年一個刻度）與 Y 軸（百分比）
   scale_x_date(date_breaks = "6 months", date_labels = "%Y-%m") +
+<<<<<<< Updated upstream
   scale_y_continuous(labels = percent_format(accuracy = 0.1)) +
   
   # 套用你既有的全域 UI 主題設定
+=======
+  scale_y_continuous(labels = percent_format(accuracy = 0.1), expand = expansion(mult = c(0, 0.2))) +
+  
+  # 套用全域 UI 主題設定
+>>>>>>> Stashed changes
   theme_minimal(base_size = ui_config$base_size, base_family = ui_config$font_family) +
   theme(
     plot.title = element_text(face = "bold", size = ui_config$title_size),
@@ -325,6 +372,28 @@ p_rtx_modern <- ggplot(df_rtx_40_50, aes(x = date, y = percentage_clean, color =
     color = "顯示卡型號"
   )
 
+<<<<<<< Updated upstream
+=======
+# 動態疊加 event_dict 中 2022-10-01 之後的顯卡歷史事件（如《黑神話：悟空》發售）
+rtx_events <- event_dict[["Video Card Description"]] %>% 
+  filter(date >= as.Date("2022-10-01") & date <= max(df_rtx_40_50$date, na.rm = TRUE))
+
+if (nrow(rtx_events) > 0) {
+  p_rtx_modern <- p_rtx_modern +
+    geom_vline(data = rtx_events, aes(xintercept = date), color = ui_config$color_normal, linetype = "dashed", linewidth = 0.6, alpha = 0.8) +
+    geom_label_repel(
+      data = rtx_events,
+      aes(x = date, y = y_max_rtx, label = paste0(format(date, "%Y-%m-%d"), "\n", label)),
+      nudge_y = nudge_rtx,
+      direction = "both", box.padding = 0.5, point.padding = 0.5, force = 5, max.overlaps = Inf, min.segment.length = 0,
+      hjust = 0.5, segment.color = ui_config$segment_color, segment.linetype = ui_config$segment_linetype, segment.size = ui_config$segment_linewidth,
+      fill = alpha("white", 0.8), color = ui_config$color_text, family = ui_config$font_family, size = ui_config$label_size, fontface = "bold", inherit.aes = FALSE
+    ) +
+    coord_cartesian(clip = "off") +
+    theme(plot.margin = margin(t = 90, r = 30, b = 10, l = 30))
+}
+
+>>>>>>> Stashed changes
 # 顯示圖表
 print(p_rtx_modern)
 
@@ -335,4 +404,9 @@ ggsave(
   width = 16,
   height = 9,
   dpi = 120
+<<<<<<< Updated upstream
 )
+=======
+)
+cat("RTX 40/50 系列專屬趨勢圖已成功匯出至 steam_charts_output/rtx_40_50_trend.png\n")
+>>>>>>> Stashed changes
